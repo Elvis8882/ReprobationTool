@@ -1,16 +1,27 @@
 {
   "country": "ES",
-  "score": 77,
+  "score": 76,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": -2,
+  "trend": -1,
   "sources": 271,
   "sentiment": {
     "positive": 11,
-    "neutral": 223,
-    "negative": 37
+    "neutral": 221,
+    "negative": 39
   },
   "latest_articles": [
+    {
+      "id": "bb3536079076025fac1e972556b449745da0a9f9",
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+      "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "source": "NYT > World News",
+      "published_at": "2026-11-28T05:01:10+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Spain’s Election Could Oust Sánchez"
+    },
     {
       "id": "6818624d4fb9b71edff6111fcace22c047f53116",
       "title": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground",
@@ -23,6 +34,17 @@
       "evidence": "Spanish Police Find a Vast Marijuana Bunker... Five people were arrested"
     },
     {
+      "id": "dc5acc5c65810f1187ad68293d5b0989372e2594",
+      "title": "Gareth Bale needs more backing! Former Real Madrid star scrambles for investors after Sevilla bid falls short - Yahoo Sports",
+      "summary": "Gareth Bale needs more backing! Former Real Madrid star scrambles for investors after Sevilla bid falls short&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWNKTGNCMUg1SjdfS2RwRUVGMXdMbWVZRjRfNUtNU3FuN01uQ0dmZ2dSZTRTRE1FdDR5N2dYS0hFM0Z1dkwwaENEQ3EzdVVkd2M2UGtJR2pfX1QtNXNVeFdyaEFfZEFDVjJua3BpVlE4UmlDTGMzbHpXRlEzUmZqT3U4T3VpRHZnc09CNGRtbWhiWE1YRkFjTVIyaw?oc=5",
+      "source": "Top stories - Google News",
+      "published_at": "2026-11-27T16:54:42+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": "Former Real Madrid star scrambles for investors after Sevilla bid"
+    },
+    {
       "id": "c950a2b9e8d7850e72db90713f8839f7b75de95c",
       "title": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – as it happened",
       "summary": "This blog is now closedFreelance journalist based in Madrid and host of the Sobremesa podcastVox has often been portrayed in international coverage as a party of Franco nostalgists whose ultraconservative Catholicism and…",
@@ -32,6 +54,28 @@
       "sentiment": "negative",
       "confidence": 0.7,
       "evidence": "Vox has often been portrayed... as a party of Franco nostalgists"
+    },
+    {
+      "id": "7ce82aaf328c3c6ac44f76a03b5a7c57c27468f2",
+      "title": "Spain’s Far-Right Era Ended in 1975. Will This Man Change That?",
+      "summary": "If the polls are right, Santiago Abascal’s Vox party could become the first far-right group to join a Spanish government since the days of Franco.",
+      "url": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
+      "source": "NYT > World News",
+      "published_at": "2026-11-27T14:45:20+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Vox party could become the first far-right group"
+    },
+    {
+      "id": "b9521c3d85f4d1bda3edb644d1639bec0075c962",
+      "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
+      "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-11-27T13:00:42+00:00",
+      "sentiment": "negative",
+      "confidence": 0.6,
+      "evidence": "Spain’s election could pull Madrid closer to Trump’s Washington"
     },
     {
       "id": "346abff31045c9e5a62db928744a37795a5d474d",
@@ -54,6 +98,16 @@
       "sentiment": "neutral",
       "confidence": 0.3,
       "evidence": "Leaders clash in final Spain election debate as housing dominates"
+    },
+    {
+      "id": "23bc43eee86fc680b764b3a911b226dd38dafee3",
+      "title": "European Parliament backs Horizon Europe FP10 mandate 458-190 and ECF 386-252 - CASRAI",
+      "summary": "European Parliament backs Horizon Europe FP10 mandate 458-190 and ECF 386-252&nbsp;&nbsp;CASRAIPlenary votes on Horizon Europe and ECF open way to tough trilogue talks&nbsp;&nbsp;Science|BusinessEU research conference pu…",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ja0pnVjFKZ1RsVGNLREU3cmtxUFJIVjU4ZEhyZlRPN3RMdHBoZnlqR1BuMnFBVmJkV2tEdkJRNG54MkgxT19yZDBqMkxuc3ZLUGIyc2R4SGhNTHhOY21SY1NZcHhyckhJR0Y5MDR1VWRVTHJRYkM4TVhrUXNaTEU?oc=5",
+      "source": "Top stories - Google News",
+      "published_at": "2026-11-26T23:17:45+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
     },
     {
       "id": "8f76b29b161af5a099e3f5fe88f3e1b1131f9762",
@@ -172,61 +226,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "Clashing political visions reflect a divided Spain ahead of election"
-    },
-    {
-      "id": "ed632e0b8edc4da18a6aead4f9a4582d677a7908",
-      "title": "Kilmar Ábrego García, man at center of Trump deportation battle, leaves US",
-      "summary": "Salvadorian man, who was deported in March 2025 and returned to US after supreme court ruling, leaving of own volition for SpainKilmar Ábrego García has left the United States of his own volition, his lawyers confirmed o…",
-      "url": "https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-24T23:50:31+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "travelling to Spain"
-    },
-    {
-      "id": "86afad3ac3241cffd54674a1338c1abb06f2b524",
-      "title": "Italy expresses concern to Ukraine over Libya ship attacks – as it happened",
-      "summary": "Ukraine earlier confirmed that it deployed naval drones in strikes on Russian vessels off the coast of LibyaThe leader of Spain’s leftwing Broad Front coalition has called for a drastic rethink of the country’s entire ho…",
-      "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-24T16:24:49+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Spain’s leftwing Broad Front coalition has called for a drastic rethink"
-    },
-    {
-      "id": "4c704aa4a688ac4a9852c098a52c4d2ccc9efd6e",
-      "title": "Leftwing coalition leader calls for rental revolution as Spain heads for snap election",
-      "summary": "Exclusive: Ada Colau hopes public anger over housing will transfer into support for her Broad Front coalition in Sunday’s voteThe leader of Spain’s leftwing Broad Front coalition has called for a drastic rethink of the c…",
-      "url": "https://www.theguardian.com/world/2026/nov/24/spain-election-ada-colau-broad-front-far-right",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-24T12:22:04+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Spain heads for snap election"
-    },
-    {
-      "id": "094d704d9aa5409c4e8f9e0b8db2734b5e8cff34",
-      "title": "EU to impose cap on Chinese hybrid EV imports next month",
-      "summary": "Temporary quotas on vehicles entering the bloc will also apply to cars from the UK, Japan and TurkeyThe EU will next month impose its threatened caps on the number of Chinese hybrid cars that can be imported into the blo…",
-      "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-24T10:59:40+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "43bdbf3bb830c317b576ec28554041f5e5964216",
-      "title": "Latvia lodges a protest with the Russian Federation regarding the consequences of its war of aggression against Ukraine and violations of the airspace of European Union and NATO member states - Ārlietu ministrija",
-      "summary": "Latvia lodges a protest with the Russian Federation regarding the consequences of its war of aggression against Ukraine and violations of the airspace of European Union and NATO member states&nbsp;&nbsp;Ārlietu ministrij…",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcWNOTjAtT1Y0VFlHWE9QdkZzNV9oelRzdW5Hb3JxNTlRdmNPX0JyYzRZTGtCTlpWVXlaaDRRR25Zb3NwaW8wMzl1VHhtZGxlaTlKU1JNQnZEb1B0THpDTTZhblVvUFRQZG9OVTFrbHFESnljYmN6Mko4NTJKOW0zek5yQ2hteUNEbnFZd3V6QS1LU3V4RHBmUzlubW9Wci1ITWFvWHFwWnV2ZnM0SmhncV9yZGhZZGVHdkRoTFF1QzMxcGhQYlRTYTFFbXBWWWcwcVBoQlVybDE3WnlCTFozVm90Vm5hUDVpZGJVdTdyRnl4NFdhOVE4dDNPVm04VTRfeG5EN21wY1JweUxObTZ1TUdEMFlZb015TGZwbFptbw?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-11-23T18:57:13+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-27T18:55:17Z"
+  "last_updated": "2026-11-28T17:37:08Z"
 }
