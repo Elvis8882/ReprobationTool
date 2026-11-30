@@ -4,13 +4,24 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 23,
+  "sources": 24,
   "sentiment": {
     "positive": 1,
-    "neutral": 9,
+    "neutral": 10,
     "negative": 14
   },
   "latest_articles": [
+    {
+      "id": "7f9560fac1696d9ffc32e6b7af9acca17060acb9",
+      "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+      "summary": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+      "source": "NYT > World News",
+      "published_at": "2026-11-30T21:00:58+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Former Syrian General Accused of Chemical Weapons Attacks"
+    },
     {
       "id": "1d86e2e1226e1c7493bb5c6a97b9c9660f0bc7b1",
       "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
@@ -219,19 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.9,
       "evidence": "Assad regime planned US journalist's kidnap"
-    },
-    {
-      "id": "a02f0832748be1cb316a9316d624d9ccfa55910d",
-      "title": "Latest Energy Crisis Leaves Governments With Few Good Options",
-      "summary": "From Indonesia to Guatemala to Syria, shortages and price increases are setting off protests and blackouts.",
-      "url": "https://www.nytimes.com/2026/09/15/world/asia/syria-fuel-price-protests-world.html",
-      "source": "NYT > World News",
-      "published_at": "2026-09-15T13:52:33+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Syria, shortages and price increases are setting off protests"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-29T17:41:39Z"
+  "last_updated": "2026-11-30T22:20:06Z"
 }
