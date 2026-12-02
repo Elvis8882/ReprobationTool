@@ -4,13 +4,24 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 5,
+  "sources": 6,
   "sentiment": {
     "positive": 1,
-    "neutral": 4,
+    "neutral": 5,
     "negative": 0
   },
   "latest_articles": [
+    {
+      "id": "19f8638363568762d493e2fcf6271b7bd5bf96f3",
+      "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+      "summary": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-02T00:03:52+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "peace with Armenia"
+    },
     {
       "id": "3b6fff160bf38ebc146f53c01c3be09a1d6312ab",
       "title": "COP17 Biodiversity Talks in Yerevan, Armenia",
@@ -68,5 +79,5 @@
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-30T22:20:06Z"
+  "last_updated": "2026-12-02T06:43:20Z"
 }

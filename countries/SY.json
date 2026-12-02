@@ -4,13 +4,24 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 24,
+  "sources": 25,
   "sentiment": {
     "positive": 1,
-    "neutral": 10,
+    "neutral": 11,
     "negative": 14
   },
   "latest_articles": [
+    {
+      "id": "4d5fa4864ef6eab4e3a590dae9c2936bf7c44d38",
+      "title": "French mother sentenced to 16 years for role as IS propagandist",
+      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-01T11:16:35+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "7f9560fac1696d9ffc32e6b7af9acca17060acb9",
       "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
@@ -21,6 +32,17 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "Former Syrian General Accused of Chemical Weapons Attacks"
+    },
+    {
+      "id": "5d106cb73df31cb5230684e24560a7858b89de80",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-11-30T19:37:09+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "oversaw Syria's chemical weapons programme"
     },
     {
       "id": "1d86e2e1226e1c7493bb5c6a97b9c9660f0bc7b1",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.6,
       "evidence": "driver betrayed him to the Syrian regime for rewards"
-    },
-    {
-      "id": "e5be5812b6d789fa0aee5050ea91a9606df4af23",
-      "title": "US court sentences ex-Syrian official who ran notorious ‘punishment wing’ to 60 years",
-      "summary": "Samir Ousman al-Sheikh, part of Bashar al-Assad’s regime, was in charge of Adra prison where prisoners were torturedThis article contains descriptions of torture.A US federal court in Los Angeles sentenced a former Syria…",
-      "url": "https://www.theguardian.com/us-news/2026/sep/17/court-sentence-ex-syrian-official",
-      "source": "World news - The Guardian",
-      "published_at": "2026-09-18T00:37:22+00:00",
-      "sentiment": "positive",
-      "confidence": 0.8,
-      "evidence": "sentenced former Syrian official who ran notorious prison"
-    },
-    {
-      "id": "99aca68ee45f6b9e02e2e19eef601b39c5c30b4c",
-      "title": "Assad regime planned US journalist's kidnap for weeks, BBC finds",
-      "summary": "Austin Tice’s abduction was approved by Syria’s former leader Bashar al-Assad, a source claims.",
-      "url": "https://www.bbc.co.uk/news/articles/cv0lrxw6ygl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-09-17T05:00:18+00:00",
-      "sentiment": "negative",
-      "confidence": 0.9,
-      "evidence": "Assad regime planned US journalist's kidnap"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-30T22:20:06Z"
+  "last_updated": "2026-12-02T06:43:20Z"
 }

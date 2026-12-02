@@ -1,16 +1,181 @@
 {
   "country": "IL",
   "score": 1,
-  "score_label": "Negative",
-  "assessment": "High negative coverage",
+  "score_label": "Caution",
+  "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 582,
+  "sources": 601,
   "sentiment": {
     "positive": 11,
-    "neutral": 280,
-    "negative": 292
+    "neutral": 298,
+    "negative": 293
   },
   "latest_articles": [
+    {
+      "id": "3ac670102d00188e134462fc6c58786422bfd46f",
+      "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+      "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-02T05:11:23+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "8904209db8f9693ec9f1d2f347d0f466a58b6ad2",
+      "title": "Israeli Extremists Attack 2 Churches in West Bank",
+      "summary": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-02T03:35:59+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Israeli Extremists Attack 2 Churches in West Bank"
+    },
+    {
+      "id": "30c37a821eab4c7461504cef517b97da41e99019",
+      "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+      "summary": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-02T03:34:40+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Israel Likely Committed War Crimes in Lebanon"
+    },
+    {
+      "id": "b80157b9e5bf54fb36622b1071525d0dcefd578b",
+      "title": "The hospital bombed in a ceasefire – podcast",
+      "summary": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern GazaIt was the early hours of 12 November, and Goher Rahbour cou…",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-02T03:00:18+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "impact of an Israeli airstrike"
+    },
+    {
+      "id": "26af8e5a3bcc02fdd2e549e11cd9f3bbaa20fcba",
+      "title": "Israeli opposition parties near final agreement on coalition to oust Netanyahu",
+      "summary": "The latest agreement means the opposition led by Gadi Eisenkot now controls enough seats to form at least a minority government with supporting votes from cooperative Arab parties.",
+      "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-01T22:32:46+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "84f5ab6f1d870c50f3776d35011367541620f371",
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+      "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PMDonald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israe…",
+      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-01T19:30:34+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "93087b7211deffb2d8a0152d9f2530ed100b489b",
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-01T19:05:05+00:00",
+      "sentiment": "negative",
+      "confidence": 0.6,
+      "evidence": "West Bank church set on fire by Israeli extremists"
+    },
+    {
+      "id": "44d068d4ddaa30ad483119c2a635ee17cb8bb15f",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-01T17:47:29+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "acd12cb2f08cb5f30badf5fb72699b8f7792827f",
+      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+      "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-01T16:59:22+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Will Israel Get a New Prime Minister"
+    },
+    {
+      "id": "71a891a91b8c14af530fceec55829f0d2c317d58",
+      "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
+      "summary": "Hezbollah’s attacks on northern Israel also amounted to war crimes, the report said, because they targeted civilian population centers.",
+      "url": "https://www.washingtonpost.com/world/2026/12/01/un-cites-reasonable-grounds-believe-israel-committed-war-crimes-lebanon/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-01T16:20:00+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Israel committed war crimes in Lebanon"
+    },
+    {
+      "id": "cdd2730b6368e0dbd4a736599f0b2277876658c9",
+      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "summary": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrumIsraeli militants have attacked two Palestinian churches and a monastery in the occupied West Ba…",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-01T14:14:49+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Israeli militants burn nativity scene"
+    },
+    {
+      "id": "373c5a48c4ec6773104cbe68f144b04826fec63c",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-01T13:46:27+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Israeli extremists set fire to West Bank churches"
+    },
+    {
+      "id": "572e078e3f99d014c8c954597bf9a3f87ed144ae",
+      "title": "UK charity that donated to illegal Israeli settlement shuts after Guardian report",
+      "summary": "Friends of Yeshivat Shavei Hevron had sent nearly £200,000 to Israeli school in Palestinian city of Hebron in West BankA British charity has stopped operating after the Guardian revealed it was funding a religious school…",
+      "url": "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-01T12:07:01+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "illegal Israeli settlement"
+    },
+    {
+      "id": "25c13d026234fe1592acb34fd9ff8b42abd40ecc",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-01T06:12:20+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "29589dcf5e62058b3051f131b84158efcb6f4750",
+      "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+      "summary": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+      "source": "NYT > World News",
+      "published_at": "2026-11-30T20:32:26+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "2f2943cad5836ec4253e2ef69acae90a17a04bab",
       "title": "Nvidia Announces \"Massive\" AI Infrastructure Build-Out In US",
@@ -45,6 +210,17 @@
       "evidence": "Netanyahu Junked Iran Attack Plans"
     },
     {
+      "id": "a34902b1c4db6f029902756045cf1cd88ac97426",
+      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+      "source": "NYT > World News",
+      "published_at": "2026-11-30T17:37:50+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Prime Minister Benjamin Netanyahu of Israel"
+    },
+    {
       "id": "f63697e7a0ff79f825c9bcb6d27c861bc4dc0bb6",
       "title": "Israel approves limited deployment of international force in Gaza",
       "summary": "The move follows Jared Kushner's warning that Israel was trending toward “global-pariah status.”",
@@ -54,184 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.4,
       "evidence": "Israel approves limited deployment of international force in Gaza"
-    },
-    {
-      "id": "8d756b50680ce3e5870dc16b449125401f08027b",
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-29T16:45:15+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "No Sign of Unity Deal in Israel"
-    },
-    {
-      "id": "be3249d3a5db68cb52445dcfff22b2abdd51e400",
-      "title": "No breakthrough in Netanyahu-Eisenkot meeting on Israel govt; further talks unlikely",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu's efforts to forge a national unity government alongside Gadi Eisenkot have fallen short. Their two-hour discussion ended without a consensus on crucial topics. Going forward, Ei…",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/no-breakthrough-in-netanyahu-eisenkot-meeting-on-israel-unity-government-further-talks-unlikely/articleshow/136268605.cms",
-      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
-      "published_at": "2026-11-29T13:59:08+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "No breakthrough in Netanyahu-Eisenkot meeting on Israel govt"
-    },
-    {
-      "id": "3f4d160a3ddc356591ba36d9863c16e8fa9136f4",
-      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-29T13:33:07+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Netanyahu... Offers Rival Lead in Unity Government"
-    },
-    {
-      "id": "84b205d99b78097290f62f3cf090efc1528dd11d",
-      "title": "Israel, US Military Integrate AI Into Cyber Defence Exercise For First Time",
-      "summary": "According to an IDF official, the exercise incorporated AI capabilities for the first time.",
-      "url": "https://www.ndtv.com/world-news/israel-us-military-integrate-ai-into-cyber-defence-exercise-for-first-time-12390351#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-11-28T17:41:43+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Israel, US Military Integrate AI Into Cyber Defence"
-    },
-    {
-      "id": "7f3a66d555c5cb5b1a24a2138aeb55b2a5040ecf",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-11-28T17:11:37+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": "UK-Israeli companies is set to start exploring"
-    },
-    {
-      "id": "b0fc2a2f83a536d6232db77576d7600a78dc692f",
-      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-      "summary": "The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.",
-      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-28T17:11:02+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Israeli Strike Kills 2 Workers at Gaza Clinic"
-    },
-    {
-      "id": "1ecf8021e0053bccb444c9978c98895aeac6f1a9",
-      "title": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
-      "summary": "At least 17 Doctors Without Borders members have been killed in Gaza since October 2023, the charity said.",
-      "url": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/",
-      "source": "World (Washington post)",
-      "published_at": "2026-11-28T16:55:16+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Israeli strike on Gaza kills 2 Doctors Without Borders staff"
-    },
-    {
-      "id": "e789aa2de03486865c483b4a952e11dc02aa18c0",
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Fr…",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-28T14:11:53+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "leading critic of Israeli abuses in Gaza and West Bank"
-    },
-    {
-      "id": "926bab309342f10863a02d8abaaa12351c8952c1",
-      "title": "Argentina loses bid to block oil drilling near British-controlled Falkland Islands",
-      "summary": "An international maritime tribunal has dismissed Argentina's plea to halt the UK-Israeli Sea Lion oil drilling project. Argentina argues that the drilling threatens its territorial rights over the Falkland Islands, which…",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/argentina-loses-bid-to-block-oil-drilling-near-british-controlled-falkland-islands/articleshow/136246846.cms",
-      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
-      "published_at": "2026-11-28T12:25:05+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "UK-Israeli Sea Lion oil drilling project"
-    },
-    {
-      "id": "9ccfcb69a5935c8c48e197b197587ba55a006b17",
-      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-      "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of HamasIsraeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff mem…",
-      "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-28T12:14:49+00:00",
-      "sentiment": "negative",
-      "confidence": 0.9,
-      "evidence": "Israeli forces have bombed a clinic"
-    },
-    {
-      "id": "8310d666859de2844ffbf634f301b6392e760bb1",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-11-28T10:34:58+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Israeli strike on Gaza medical clinic, MSF says"
-    },
-    {
-      "id": "8c2563dd46128e3fbe8f37285c0407ad5bf2e033",
-      "title": "Hamas Claims Its Chief's Youngest Son Survived Israeli Attack In Gaza",
-      "summary": "Four of Hamas chief Khalil al-Hayya's sons have already been killed in Israeli attacks.",
-      "url": "https://www.ndtv.com/world-news/hamas-claims-its-chiefs-youngest-son-izz-al-din-al-hayya-survived-israeli-attack-in-gaza-12386941#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-11-28T03:02:38+00:00",
-      "sentiment": "positive",
-      "confidence": 0.6,
-      "evidence": "Four of Hamas chief Khalil al-Hayya's sons have already been killed"
-    },
-    {
-      "id": "30a60b187d43209b3dd7a5b0d5904fe9500900ea",
-      "title": "Israel Says Killed 2 'Terrorists' Working At Doctors Without Borders Clinic In Gaza",
-      "summary": "The men worked as security guards at the clinic in Gaza City, with the Israel Defense Forces (IDF) identifying one of them as a Hamas artillery cell commander.",
-      "url": "https://www.ndtv.com/world-news/israel-says-killed-2-terrorists-working-at-doctors-without-borders-clinic-in-gaza-12387281#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-11-28T02:57:11+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "Israel Says Killed 2 'Terrorists' Working At Doctors Without Borders Clinic"
-    },
-    {
-      "id": "5010cd8d5d7fb54686a45b853224f964903aa161",
-      "title": "How Israel’s odd-couple politics could be close to toppling Netanyahu",
-      "summary": "Alliances that seemed unthinkable before the Oct. 27 election are now possible or even likely, as campaign trail taboos give way to realpolitik coalition talks.",
-      "url": "https://www.washingtonpost.com/world/2026/11/27/how-israels-odd-couple-politics-could-be-close-toppling-netanyahu/",
-      "source": "World (Washington post)",
-      "published_at": "2026-11-27T18:24:12+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Israel’s odd-couple politics could be close to toppling Netanyahu"
-    },
-    {
-      "id": "e5e6ff6ee2ee12464a60e83c05513b5956a2d995",
-      "title": "Jared Kushner’s 70-minute interview reveals perils of treating Putin like a corporate rival",
-      "summary": "Trump’s son-in-law and senior negotiator paints Russian invasion of Ukraine as a misunderstanding to be resolvedIn the space of a 70-minute interview, Jared Kushner – Donald Trump’s son-in-law and a prominent US negotiat…",
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-27T16:49:59+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": "US negotiator in Russia, Gaza and Iran"
-    },
-    {
-      "id": "d1c4fb1f29a3fdf6076e5dfb5c750742df07e7de",
-      "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
-      "summary": "Dropping of corruption charges against Israeli PM after unusual intervention could set damaging precedentThe Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on prosecutors to end proceedin…",
-      "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-27T10:48:29+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "could set damaging precedents for media independence"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-30T22:20:06Z"
+  "last_updated": "2026-12-02T06:43:20Z"
 }

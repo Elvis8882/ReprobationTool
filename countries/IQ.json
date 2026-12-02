@@ -1,16 +1,38 @@
 {
   "country": "IQ",
-  "score": 58,
+  "score": 59,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
+  "trend": 1,
   "sources": 32,
   "sentiment": {
     "positive": 2,
-    "neutral": 17,
-    "negative": 13
+    "neutral": 19,
+    "negative": 11
   },
   "latest_articles": [
+    {
+      "id": "518cebf8668e27ca1d66fd3608911b02db1a52c2",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-11-30T19:55:38+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "d9d317717847d3d2def7589d943c4d445cd38047",
+      "title": "Iran urges Iraq to strengthen border security during Tehran visit",
+      "summary": "In a significant diplomatic dialogue, Iraqi National Security Adviser Qasim al-Aboudi and Iranian Foreign Minister Abbas Araqchi focused on bolstering border security measures. Their conversations emphasized the need to…",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-urges-iraq-to-strengthen-border-security-during-tehran-visit/articleshow/136270438.cms",
+      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
+      "published_at": "2026-11-29T15:37:32+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Iraqi National Security Adviser Qasim al-Aboudi"
+    },
     {
       "id": "90f6a23730f1608921bcb65f58ea39bd8745923f",
       "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.6,
       "evidence": "damage in a drone strike launched form Iraq"
-    },
-    {
-      "id": "327853d76072bd71bc490e4cc757327173b4ecf5",
-      "title": "Iran Airlines Cancel International Flights As US Tightens Sanctions",
-      "summary": "A travel agent in Tehran told AFP that flights to Baghdad, Muscat and Qatar were also halted.",
-      "url": "https://www.ndtv.com/world-news/iran-airlines-cancels-international-flights-as-us-tightens-sanctions-on-tehran-aviation-sector-12090085#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-09-24T09:32:53+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "flights to Baghdad... halted"
-    },
-    {
-      "id": "e136d79ff4551dfd4b121929570f2d1dcb4d2898",
-      "title": "Iraq’s Prime Minister Al-Zaidi Vows to Disarm Iran-backed Militias",
-      "summary": "Ali al-Zaidi is a political neophyte hoping to succeed where previous leaders failed. In an interview, he laid out an ambitious timeline that could prove hard to meet.",
-      "url": "https://www.nytimes.com/2026/09/21/world/middleeast/iraq-prime-minister-interview-disarm-militias.html",
-      "source": "NYT > World News",
-      "published_at": "2026-09-21T21:04:34+00:00",
-      "sentiment": "positive",
-      "confidence": 0.6,
-      "evidence": "Iraq’s Prime Minister Al-Zaidi Vows to Disarm Iran-backed Militias"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-11-30T22:20:06Z"
+  "last_updated": "2026-12-02T06:43:20Z"
 }
