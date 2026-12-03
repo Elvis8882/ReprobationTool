@@ -1,16 +1,27 @@
 {
   "country": "DZ",
   "score": 55,
-  "score_label": "Negative",
-  "assessment": "High negative coverage",
+  "score_label": "Caution",
+  "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 4,
+  "sources": 5,
   "sentiment": {
     "positive": 0,
-    "neutral": 2,
+    "neutral": 3,
     "negative": 2
   },
   "latest_articles": [
+    {
+      "id": "560e8daf99dd2f58e350b2232f6ec5aa488e6087",
+      "title": "Why a campaign for children to pray at dawn is causing stir in Algeria",
+      "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-02T12:19:47+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
     {
       "id": "a46df0cdb05e74c0a0ee88f0e6822cb13cd8932a",
       "title": "Ballon d'Or ceremony raises case of French sports journalist jailed in Algeria",
@@ -57,5 +68,5 @@
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-02T06:43:20Z"
+  "last_updated": "2026-12-03T11:07:08Z"
 }

@@ -1,16 +1,38 @@
 {
   "country": "NO",
-  "score": 77,
+  "score": 74,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 31,
+  "trend": -3,
+  "sources": 32,
   "sentiment": {
-    "positive": 4,
-    "neutral": 25,
+    "positive": 3,
+    "neutral": 27,
     "negative": 2
   },
   "latest_articles": [
+    {
+      "id": "b573fa8c88912fb1f04cc450a2509de05498ceec",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-03T10:37:57+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Norway ousts Nobel Peace Prize chair"
+    },
+    {
+      "id": "bfc182180da7ba8f09b70a61b6a2f3dbb0214574",
+      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+      "summary": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-02T19:12:16+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Norway’s Governing Party"
+    },
     {
       "id": "1b530eb88d9e98fa48f41169cad144d4b5b13142",
       "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
@@ -208,30 +230,8 @@
       "sentiment": "positive",
       "confidence": 0.8,
       "evidence": "wins Nobel Peace Prize"
-    },
-    {
-      "id": "9753132c8c3ac2f81ff64def1291056e3a9bbb2e",
-      "title": "\"If You Clap More...\": Navi Pillay Jokes About Sharing Nobel Prize With Trump",
-      "summary": "The award will be presented at a formal ceremony in Oslo",
-      "url": "https://www.ndtv.com/world-news/navi-pillay-nobel-peace-prize-winner-if-you-clap-more-navi-pillay-jokes-on-sharing-nobel-prize-with-trump-12161536#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-10-09T12:22:08+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
-    },
-    {
-      "id": "1f36d06a3b96192300a5400f798e676a5690d073",
-      "title": "ICJ judge Navi Pillay wins Nobel peace prize for promoting international law",
-      "summary": "Committee recognises work of South African who chaired UN commission that concluded Israel was guilty of genocide in GazaThe Nobel peace prize has been awarded to Navi Pillay, the South African former UN human rights chi…",
-      "url": "https://www.theguardian.com/world/2026/oct/09/navanethem-navi-pillay-wins-nobel-peace-prize",
-      "source": "World news - The Guardian",
-      "published_at": "2026-10-09T11:24:10+00:00",
-      "sentiment": "positive",
-      "confidence": 0.6,
-      "evidence": "promoting international law"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-02T06:43:20Z"
+  "last_updated": "2026-12-03T11:07:08Z"
 }

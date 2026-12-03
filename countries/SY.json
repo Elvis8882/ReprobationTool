@@ -4,13 +4,24 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 25,
+  "sources": 26,
   "sentiment": {
     "positive": 1,
     "neutral": 11,
-    "negative": 14
+    "negative": 15
   },
   "latest_articles": [
+    {
+      "id": "2e1cfdaea9a3ae178a5ac82258a51bd071716c58",
+      "title": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
+      "summary": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack.",
+      "url": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-02T23:55:41+00:00",
+      "sentiment": "negative",
+      "confidence": 0.6,
+      "evidence": "Syrian leader Bashar al-Assad ordered the killing"
+    },
     {
       "id": "4d5fa4864ef6eab4e3a590dae9c2936bf7c44d38",
       "title": "French mother sentenced to 16 years for role as IS propagandist",
@@ -219,19 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.1,
       "evidence": "Syrian Man Breaks Wall To Recover A Lost Library"
-    },
-    {
-      "id": "cca24c99e7eecf1067397bc07fc36b82cdf176eb",
-      "title": "US journalist vanished in Syria 14 years ago; now his driver’s shocking betrayal is revealed",
-      "summary": "Austin Tice, a journalist, disappeared in Syria in 2012 while covering the civil war.  New BBC findings suggest his driver betrayed him to the Syrian regime for rewards.  Confidential intelligence files indicate the Syri…",
-      "url": "https://timesofindia.indiatimes.com/world/us/14-years-after-he-vanished-a-shocking-betrayal-may-reveal-what-happened-to-us-journalist-austin-tice-in-syria/articleshow/134329387.cms",
-      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
-      "published_at": "2026-09-18T10:14:16+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "driver betrayed him to the Syrian regime for rewards"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-02T06:43:20Z"
+  "last_updated": "2026-12-03T11:07:08Z"
 }

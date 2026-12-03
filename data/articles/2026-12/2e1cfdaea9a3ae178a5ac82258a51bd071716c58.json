@@ -1,0 +1,41 @@
+{
+  "id": "2e1cfdaea9a3ae178a5ac82258a51bd071716c58",
+  "title": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
+  "summary_full": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack.",
+  "summary_public": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack.",
+  "url": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
+  "published_at": "2026-12-02T23:55:41+00:00",
+  "source": "World (Washington post)",
+  "language": "en",
+  "countries_detected": [
+    "FR",
+    "LB",
+    "SY"
+  ],
+  "countries_scored": [
+    "FR",
+    "LB",
+    "SY"
+  ],
+  "sentiment_by_country": {
+    "FR": {
+      "label": "positive",
+      "confidence": 0.7,
+      "evidence": "Hassan was arrested on a French warrant"
+    },
+    "LB": {
+      "label": "neutral",
+      "confidence": 0.4,
+      "evidence": "Lebanon arrests ex-official"
+    },
+    "SY": {
+      "label": "negative",
+      "confidence": 0.6,
+      "evidence": "Syrian leader Bashar al-Assad ordered the killing"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-03T11:07:07+00:00",
+  "processed_at": "2026-12-03T11:07:07+00:00"
+}
