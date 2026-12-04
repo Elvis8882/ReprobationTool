@@ -1,16 +1,38 @@
 {
   "country": "SA",
-  "score": 16,
+  "score": 17,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
+  "trend": 1,
   "sources": 279,
   "sentiment": {
     "positive": 22,
-    "neutral": 130,
-    "negative": 129
+    "neutral": 131,
+    "negative": 128
   },
   "latest_articles": [
+    {
+      "id": "a1f0d90f273ec6ab55dd0b03cce4384d82794d65",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-04T06:28:41+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "79e6a29c5f8fce1f56a8a5b0297049e4271b84b8",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-03T19:10:57+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Saudi exercise"
+    },
     {
       "id": "ccc3fa4200c54c6dd0c276e9444935f9d3bf553d",
       "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.7,
       "evidence": "Saudi Arabia and other oil producers blocked any mention of phasing out coal"
-    },
-    {
-      "id": "4376aeb534965682f838c104282b21f76171db08",
-      "title": "Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.",
-      "summary": "Saudi Arabia said it destroyed a drone launched by Iran-backed Houthis, while Bahrain said an industrial facility was hit by Iranian projectiles.",
-      "url": "https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-11-22T13:25:47+00:00",
-      "sentiment": "positive",
-      "confidence": 0.6,
-      "evidence": "Saudi Arabia said it destroyed a drone launched by Iran-backed Houthis"
-    },
-    {
-      "id": "432c7799e56bb9b254e76e5028a16f9e18b22c3c",
-      "title": "Saudi Sovereign Wealth Fund Tower Damaged as Houthis Attack Riyadh",
-      "summary": "An aerial attack by the Yemeni militia affected several floors of a skyscraper that is home to the Public Investment Fund, without causing injuries, according to Saudi authorities.",
-      "url": "https://www.nytimes.com/2026/11/19/world/middleeast/saudi-pif-riyadh-tower-houthis-attack.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-19T16:17:54+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Saudi Sovereign Wealth Fund Tower Damaged as Houthis Attack Riyadh"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-03T11:07:08Z"
+  "last_updated": "2026-12-04T17:50:19Z"
 }

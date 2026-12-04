@@ -4,13 +4,46 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 26,
+  "sources": 29,
   "sentiment": {
     "positive": 1,
-    "neutral": 11,
+    "neutral": 14,
     "negative": 15
   },
   "latest_articles": [
+    {
+      "id": "c4202e6707344eb5297e82781ec4df538b80bb6e",
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+      "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-04T17:28:55+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "southern Syria"
+    },
+    {
+      "id": "a1f0d90f273ec6ab55dd0b03cce4384d82794d65",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-04T06:28:41+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "79e6a29c5f8fce1f56a8a5b0297049e4271b84b8",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-03T19:10:57+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Syria says"
+    },
     {
       "id": "2e1cfdaea9a3ae178a5ac82258a51bd071716c58",
       "title": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
@@ -197,41 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.6,
       "evidence": "'Mysterious' Syria Chapter"
-    },
-    {
-      "id": "135ff4a2b751acf1be3bbf84c0e806c394bc9d13",
-      "title": "At U.N. Meeting, Syria’s Leader Is Strengthened, but Faces a Difficult Test",
-      "summary": "President Ahmed al-Sharaa has improved his diplomatic standing since he last addressed the U.N. General Assembly but faces mounting domestic economic and security challenges.",
-      "url": "https://www.nytimes.com/2026/09/23/world/middleeast/syria-un-general-assembly-al-sharaa.html",
-      "source": "NYT > World News",
-      "published_at": "2026-09-23T12:18:57+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Syria’s Leader Is Strengthened"
-    },
-    {
-      "id": "7e0f8aa3e601e3a76cc09334bcd202aeb7f9aae3",
-      "title": "Caught On Camera, Syrian President Al-Sharaa Seen Scrolling Reels At UN Meet",
-      "summary": "This is al-Sharaa's second appearance at the UN General Assembly",
-      "url": "https://www.ndtv.com/world-news/caught-on-camera-syrian-president-al-sharaa-seen-scrolling-reels-at-un-meet-12085986#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-09-23T09:25:54+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": "Syrian President Al-Sharaa Seen Scrolling Reels At UN Meet"
-    },
-    {
-      "id": "91533d028c578f4f07405770552c2ebc683f8a9d",
-      "title": "After 15 Years In Hiding, Syrian Man Breaks Wall To Recover A Lost Library",
-      "summary": "The library represents a lifetime of collecting and religious study.",
-      "url": "https://www.ndtv.com/world-news/after-15-years-in-hiding-syrian-man-breaks-wall-to-recover-a-lost-library-12063174#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-09-18T11:09:40+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": "Syrian Man Breaks Wall To Recover A Lost Library"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-03T11:07:08Z"
+  "last_updated": "2026-12-04T17:50:19Z"
 }
