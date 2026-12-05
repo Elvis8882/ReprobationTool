@@ -4,13 +4,24 @@
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 32,
+  "sources": 33,
   "sentiment": {
     "positive": 4,
-    "neutral": 18,
+    "neutral": 19,
     "negative": 10
   },
   "latest_articles": [
+    {
+      "id": "50c31c1a4704d235b8fa02f27860be05066a533e",
+      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+      "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+      "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-05T15:13:11+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": ""
+    },
     {
       "id": "f442663fbd71e1df5b030da56a73cff154215a9a",
       "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
@@ -219,19 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "war in Gaza, Lebanon and Iran"
-    },
-    {
-      "id": "e70516b03e13ec6d4fe7e5b646528ee1a00fc107",
-      "title": "Trump faces tough choices as Iran dangles deal to reopen Hormuz before US midterms",
-      "summary": "Iran’s seven-day timetable would restart nuclear talks, but will the US be willing to deliver on terms that include reining in Israel in Lebanon?Iran’s seven-day timetable to reopen the strait of Hormuz and start talks o…",
-      "url": "https://www.theguardian.com/world/2026/sep/25/trump-tough-choices-iran-accelerated-deal-reopen-hormuz-midterm-elections",
-      "source": "World news - The Guardian",
-      "published_at": "2026-09-25T15:43:59+00:00",
-      "sentiment": "positive",
-      "confidence": 0.6,
-      "evidence": "Israel’s attacks on Hezbollah in Lebanon"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-04T17:50:19Z"
+  "last_updated": "2026-12-05T17:51:20Z"
 }
