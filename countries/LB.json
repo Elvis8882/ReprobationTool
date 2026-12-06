@@ -1,16 +1,38 @@
 {
   "country": "LB",
-  "score": 62,
+  "score": 64,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
-  "sources": 33,
+  "trend": 2,
+  "sources": 32,
   "sentiment": {
     "positive": 4,
-    "neutral": 19,
-    "negative": 10
+    "neutral": 20,
+    "negative": 8
   },
   "latest_articles": [
+    {
+      "id": "acc1105358d8f82dfed029b4c0bb5a3cfa43b49b",
+      "title": "Hezbollah leader vows more protests after Beirut clashes erupt over group’s arms",
+      "summary": "Naim Qassem urged the Lebanese government to \"stop and reverse course\" on an effort to curb the group's weapons, after days of clashes with security forces.",
+      "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Hezbollah leader vows more protests after Beirut clashes"
+    },
+    {
+      "id": "5512baa365aec87a9b690685c9e044b16f51df8c",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-05T18:55:01+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "50c31c1a4704d235b8fa02f27860be05066a533e",
       "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
@@ -208,30 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.1,
       "evidence": "Preserving Lebanon's stories amid war"
-    },
-    {
-      "id": "64542f3c2752543654eafb103dbbd5c9939bfacd",
-      "title": "US and Lebanon protecting wanted Syrian general, BBC finds",
-      "summary": "Bassam al-Hassan is being sheltered in return for information - including about abducted US reporter Austin Tice.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dldewl5gwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-10-08T05:00:44+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.5,
-      "evidence": "US and Lebanon protecting wanted Syrian general"
-    },
-    {
-      "id": "623d60856de781194710c4f0e85f4c9f24247bd2",
-      "title": "Israelis divided as vote that could oust Netanyahu only weeks away",
-      "summary": "Some on streets of Jerusalem pledge their support to prime minister while others hope for changeOn the streets of Jerusalem, crowded with secular and ultra-Orthodox Jews, religious nationalists, settlers, Palestinians, a…",
-      "url": "https://www.theguardian.com/world/2026/oct/01/israel-election-benjamin-netanyahu-gadi-eisenkot",
-      "source": "World news - The Guardian",
-      "published_at": "2026-10-01T04:00:30+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "war in Gaza, Lebanon and Iran"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-05T17:51:20Z"
+  "last_updated": "2026-12-06T17:44:24Z"
 }
