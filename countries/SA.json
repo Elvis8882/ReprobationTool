@@ -1,16 +1,38 @@
 {
   "country": "SA",
-  "score": 17,
+  "score": 20,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
-  "sources": 280,
+  "trend": 3,
+  "sources": 275,
   "sentiment": {
     "positive": 22,
-    "neutral": 132,
-    "negative": 128
+    "neutral": 131,
+    "negative": 124
   },
   "latest_articles": [
+    {
+      "id": "7d4038d40e2e13861742cafd1e2f9fc194658086",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering  Gulf kingdom’s image of securityYemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on…",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-07T22:06:31+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Houthis strike Riyadh’s Al Faisaliah Tower"
+    },
+    {
+      "id": "a72d32e9a001263d58b189830391f6183df8bead",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-06T23:01:33+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
     {
       "id": "27aeeaa8a6730c3f837be3ae4dd37634630d7c7b",
       "title": "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.7,
       "evidence": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower"
-    },
-    {
-      "id": "36c78f75926465d5820df934ac03aa63cca75016",
-      "title": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
-      "summary": "The people were wounded in the strike on a building in Riyadh, the Saudi authorities said. The Iran-backed militia and Saudi Arabia have been exchanging escalating attacks for weeks.",
-      "url": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-24T19:18:15+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11"
-    },
-    {
-      "id": "ace4ae954c588b8714f0d40b2eb4114575a6b7f0",
-      "title": "Riyadh's Tallest Skyscraper Hit By Airstrikes For Second Time In A Week",
-      "summary": "The Houthis have stepped up their attacks against Saudi Arabia in recent weeks",
-      "url": "https://www.ndtv.com/world-news/riyadhs-tallest-skyscraper-hit-by-airstrikes-for-second-time-in-a-week-12371632#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-11-24T14:29:59+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "attacks against Saudi Arabia in recent weeks"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-06T17:44:24Z"
+  "last_updated": "2026-12-07T22:39:50Z"
 }
