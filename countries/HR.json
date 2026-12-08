@@ -1,16 +1,26 @@
 {
   "country": "HR",
-  "score": 69,
+  "score": 55,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 100,
+  "trend": -14,
+  "sources": 97,
   "sentiment": {
-    "positive": 1,
-    "neutral": 98,
+    "positive": 0,
+    "neutral": 96,
     "negative": 1
   },
   "latest_articles": [
+    {
+      "id": "a07b7ed79bb2a98d73f8d5947f51b9cd65fca0b3",
+      "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services",
+      "summary": "European Commission said Amazon Web Services (AWS) and Microsoft Azure would face tougher obligations",
+      "url": "https://www.ndtv.com/world-news/amazon-microsoft-face-tougher-eu-rules-for-cloud-computing-services-12433599#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T09:10:30+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "e70a7273860411f927a4baafcf76a9c9d522350c",
       "title": "Economics Committee backs EU-level supervision for, and integration | Actualité | Parlement européen - European Parliament",
@@ -200,19 +210,8 @@
       "published_at": "2026-11-20T16:50:16+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "97cc9b46dc66a1da529ddab30757c4150f806057",
-      "title": "A retired architect in Dicmo, Croatia, spent nearly 50 years collecting carved stones from his family’s land, and archaeologists now say they belonged to a lost 1,900-year-old Roman arch built for Trajan",
-      "summary": "Archaeological excavations in Dicmo, Croatia, have revealed a stunning Roman triumphal arch dedicated to Emperor Trajan, believed to have stood for nearly 1,900 years. Božo Kokan's efforts in gathering stones from his re…",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-retired-architect-in-dicmo-croatia-spent-nearly-50-years-collecting-carved-stones-from-his-familys-land-and-archaeologists-now-say-they-belonged-to-a-lost-1900-year-old-roman-arch-built-for-trajan/articleshow/136015720.cms",
-      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
-      "published_at": "2026-11-20T16:39:01+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Archaeological excavations in Dicmo, Croatia, have revealed a stunning Roman triumphal arch"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-07T22:39:50Z"
+  "last_updated": "2026-12-08T21:15:13Z"
 }

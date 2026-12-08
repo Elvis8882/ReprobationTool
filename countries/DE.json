@@ -1,16 +1,169 @@
 {
   "country": "DE",
-  "score": 63,
-  "score_label": "No Commentary",
-  "assessment": "Mostly neutral/positive coverage",
-  "trend": 1,
-  "sources": 259,
+  "score": 57,
+  "score_label": "Caution",
+  "assessment": "Moderate negative coverage",
+  "trend": -6,
+  "sources": 265,
   "sentiment": {
     "positive": 28,
-    "neutral": 169,
-    "negative": 62
+    "neutral": 167,
+    "negative": 70
   },
   "latest_articles": [
+    {
+      "id": "e13d28bb6617c5688021e667b3824b98ff9f7fd3",
+      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T20:22:01+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Far-Right Party to Govern Part of Germany"
+    },
+    {
+      "id": "d7fc48fc3a4fa7ade0560e64d658ee45f2ee4fc2",
+      "title": "In far-right breakthrough, Germany’s AfD wins control of a regional government",
+      "summary": "Ulrich Siegmund of the far-right, anti-immigrant Alternative for Germany party breached coordinated resistance from other parties to become premier of Saxony-Anhalt state.",
+      "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-08T18:42:00+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Germany’s AfD wins control of a regional government"
+    },
+    {
+      "id": "28ace5dafaf79b0e45e14e6b7bde351616f33a94",
+      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T17:18:32+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "AfD Takes Power in Part of Germany"
+    },
+    {
+      "id": "6528ffb13ccc37eb0e59c92185e5b7b40b080f81",
+      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+      "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+      "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T17:04:02+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "anti-German underground"
+    },
+    {
+      "id": "89ba919a5d2b39cec0d0773d0256af5d4ff5e2b0",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-08T16:56:50+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Far right takes power in German state"
+    },
+    {
+      "id": "2c6fe732c23521a4e956366a7f14aa941daeece0",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-AnhaltFar-right politician elected as German state premier for first time since 1945Berlin correspondentAs…",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-08T16:27:37+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "Far-right takes power in German state"
+    },
+    {
+      "id": "964b1e811f386a7a74825010b79c6bd0898eee11",
+      "title": "German migrant organisations call for protection as far-right premier elected",
+      "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’Migrant organisations in Germany have called on federal and…",
+      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-08T16:25:30+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "far-right premier elected"
+    },
+    {
+      "id": "bdc5bd9590a75f2e1b0eda80c4525caf60be9172",
+      "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+      "summary": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T16:11:22+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "Far Right Takes Power in a German State"
+    },
+    {
+      "id": "2f948dfdce0b3d2785e7f290aae90e88f5badc43",
+      "title": "From UK To Germany, Chinese Smugglers Find New Way To Get Nvidia Chips",
+      "summary": "Smugglers started exploring European routes towards the end of last year",
+      "url": "https://www.ndtv.com/world-news/from-uk-to-germany-chinese-smugglers-find-new-way-to-get-nvidia-chips-12436033#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T15:52:58+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Chinese Smugglers Find New Way To Get Nvidia Chips"
+    },
+    {
+      "id": "c0ec77401105f9ed715634eb0d8025d5e1652655",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’The far right is to head a German state for the first time since the second world war, after MPs in the eastern…",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-08T15:45:55+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Far-right politician elected as German state premier"
+    },
+    {
+      "id": "19c68b673d1c66a6a6fa5ba60236216775a8c7b3",
+      "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+      "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T15:32:12+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "The Far Right Took Power in Saxony-Anhalt"
+    },
+    {
+      "id": "95c444a8fe700617105e142a609cc8593099007c",
+      "title": "German State Elects Far-Right Premier For 1st Time Since World War II",
+      "summary": "Siegmund has ridiculed charges of radicalism and insisted the party is a patriotic conservative force.",
+      "url": "https://www.ndtv.com/world-news/german-state-elects-far-right-premier-for-1st-time-since-world-war-ii-12434801#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T12:28:36+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "German State Elects Far-Right Premier For 1st Time"
+    },
+    {
+      "id": "a07b7ed79bb2a98d73f8d5947f51b9cd65fca0b3",
+      "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services",
+      "summary": "European Commission said Amazon Web Services (AWS) and Microsoft Azure would face tougher obligations",
+      "url": "https://www.ndtv.com/world-news/amazon-microsoft-face-tougher-eu-rules-for-cloud-computing-services-12433599#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T09:10:30+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "1abb1b6392590a51a4bf8cdbc0aafe34d47bd95d",
+      "title": "Who is Ulrich Siegmund?",
+      "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T08:29:38+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "far-right party is the favorite to win"
+    },
     {
       "id": "e70a7273860411f927a4baafcf76a9c9d522350c",
       "title": "Economics Committee backs EU-level supervision for, and integration | Actualité | Parlement européen - European Parliament",
@@ -75,157 +228,8 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "German machinery exporter caught in a Kremlin money laundering scheme"
-    },
-    {
-      "id": "593d597f17ec02a7e1d1a1d40c3da512f84abd12",
-      "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
-      "summary": "Germany confirmed damage to the building’s facade and windows in Ukraine’s capitalEstonia’s defence minister Martin Herem also issued a strong warning about the security of Europe’s eastern flank, as he told reporters in…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-03T10:54:47+00:00",
-      "sentiment": "positive",
-      "confidence": 0.8,
-      "evidence": "Germany summons Russian ambassador"
-    },
-    {
-      "id": "c9accb6931d5b5f158b614d41c0425ec3e3d1eab",
-      "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-      "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
-      "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-03T10:37:35+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.5,
-      "evidence": "damage German embassy"
-    },
-    {
-      "id": "b982b0f82f642d6bd8ac566493ddf6fbedf0ad45",
-      "title": "Industrial producer prices up by 1.7% in both the euro area and the EU - European Commission",
-      "summary": "Industrial producer prices up by 1.7% in both the euro area and the EU&nbsp;&nbsp;European CommissionSee more headlines and perspectives on Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04cGt4UGlCMjVyUjlocXQ0Z2tJYWFoQ1VjVDBKYWh0Sl8zdzhLRWxPTVg1ajlkeHpGRHVKcW1rblhTck9ueXNNcVN3dU9kNjRIWms2b1BGM09yOVpjZTZzREo4Mkhuc3RrS0tJVWoycUpWd0NnZVBIVEJqaUw3cVk?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-03T10:30:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "584fb2fb4fb276cdb6d3f47e01ee697718c2da52",
-      "title": "'Deliberate, brazen, vile': German embassy hit in Russian hellfire on Kyiv",
-      "summary": "A drone explosion caused damage to the German embassy in Kyiv, coinciding with Russian attacks across Ukraine. Ukrainian President Volodymyr Zelenskyy condemned these attacks as acts of terrorism. German Foreign Minister…",
-      "url": "https://timesofindia.indiatimes.com/world/europe/deliberate-brazen-vile-german-embassy-hit-in-russian-hellfire-on-kyiv/articleshow/136400011.cms",
-      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
-      "published_at": "2026-12-03T04:15:36+00:00",
-      "sentiment": "positive",
-      "confidence": 0.9,
-      "evidence": "emphasized ongoing support for Ukraine"
-    },
-    {
-      "id": "7c386f20cbc1800dfe03063b1aa2fb54f5cd3fdf",
-      "title": "24 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
-      "summary": "The extent of damage to the German embassy was not immediately clear.",
-      "url": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-12-03T02:01:00+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "German Embassy Damaged In Russian Strikes"
-    },
-    {
-      "id": "32d7efbbdfc4b408fc0c2858628b7c6e3f8ef8c5",
-      "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
-      "summary": "The German Embassy was damaged by a strike one day after shrapnel hit the residence of the British ambassador, the latest diplomatic facilities caught in Russia's air assault on Ukraine's capital.",
-      "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-02T23:54:35+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "The German Embassy was damaged by a strike"
-    },
-    {
-      "id": "ad6025a96b05be58c491d5022facd28e7051ec50",
-      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
-      "summary": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
-      "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-02T05:01:07+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "evidence": "As German Far Right Nears Power"
-    },
-    {
-      "id": "3bb57dd14eba9e44dc7610d76f5b0e1d97520734",
-      "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
-      "summary": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from warA scything wind blasted flurries of snow across the empty car park. The gates leading to the…",
-      "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-01T16:23:10+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "5d05aef05891d5a2cc66d056e0e67849ee462dd6",
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-      "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-01T15:07:46+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Ford to end vehicle production in Germany"
-    },
-    {
-      "id": "5f6ac45c0f130979c5714b11b948c4a1e1dbe550",
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-12-01T13:54:09+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Ford to end car production in Germany"
-    },
-    {
-      "id": "a156ca07042c01e0353053de46ba2e2870648a9a",
-      "title": "Ford to end car production in Germany after nearly a century",
-      "summary": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transitionFord is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to…",
-      "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-01T12:52:57+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Ford to end car production in Germany"
-    },
-    {
-      "id": "d8fefa31c19bcee526b269890730381f77e775a3",
-      "title": "Latvia has the EU's highest HIV death rate by far / Article - LSM",
-      "summary": "Latvia has the EU's highest HIV death rate by far / Article&nbsp;&nbsp;LSMHIV deaths in the EU halved over the past decade&nbsp;&nbsp;European Commission",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlNBRGJ5Uk96YXlPNVhQSnJMbWxMaF9idmlMWkFmSVh2X3FJZVpFNzFOWjNTR2lIMXV5OXFoOEMwbWNBVFVBSVBNdTdCRWZJU3dxZmNSSDl5cjRCdUJ6cVVuREFXdmJDWmRnRkxrbGo2UUpfMGJ0RkhIWmdqNERwNGthWmZMb090ZTFQWEJfU3VWeHBncVRTbDJlWHNXVUQ4aThFaHRXalhjRTVSZjRz?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-01T00:03:32+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "e464766325ab092decc187404a0eebb3c8e7a627",
-      "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
-      "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-freeGet our daily political email, free app or daily news podcastThe Greens will help the Albanese government secure its $10bn-a-year free trad…",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-30T20:54:51+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "9673b8bd899cbe0209cd8728378270d3bfd1da72",
-      "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
-      "summary": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.",
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
-      "source": "NYT > World News",
-      "published_at": "2026-11-30T16:23:15+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-07T22:39:50Z"
+  "last_updated": "2026-12-08T21:15:13Z"
 }

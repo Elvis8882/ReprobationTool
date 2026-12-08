@@ -1,16 +1,37 @@
 {
   "country": "NL",
-  "score": 99,
+  "score": 98,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 163,
+  "trend": -1,
+  "sources": 158,
   "sentiment": {
-    "positive": 14,
-    "neutral": 140,
+    "positive": 12,
+    "neutral": 137,
     "negative": 9
   },
   "latest_articles": [
+    {
+      "id": "0129807e5eff7afc35a2b17b7125755997647c71",
+      "title": "Dutch court limits shared access road use, imposes €500 daily penalty for breaches",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/world/europe/two-dutch-business-neighbours-disputed-how-a-five-metre-wide-access-road-could-be-used-a-court-restricted-it-to-passage-banned-parking-and-loading-and-set-penalties-of-500-a-day-for-breaches-of-its-orders/articleshow/136550420.cms",
+      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
+      "published_at": "2026-12-08T18:25:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": "Dutch court limits shared access road use"
+    },
+    {
+      "id": "a07b7ed79bb2a98d73f8d5947f51b9cd65fca0b3",
+      "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services",
+      "summary": "European Commission said Amazon Web Services (AWS) and Microsoft Azure would face tougher obligations",
+      "url": "https://www.ndtv.com/world-news/amazon-microsoft-face-tougher-eu-rules-for-cloud-computing-services-12433599#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T09:10:30+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "87de023befadea94b90a195d474608957395ebc1",
       "title": "Dutch Appeals Court orders €101,000 in time-barred loans deducted from son’s inheritance",
@@ -199,29 +220,8 @@
       "published_at": "2026-11-26T18:52:50+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "34ecedf13eaf1dafafd807079b201f82084c8f91",
-      "title": "EU leaders wrestle over Ukraine aid as potential Le Pen victory sparks fear",
-      "summary": "Slovakia, Hungary and Czechia want to opt out of €45bn Ukraine loan, as Germany tries to protect funding from possible far-right French presidencyEurope live – latest updatesEU leaders were bracing for a clash over long-…",
-      "url": "https://www.theguardian.com/world/2026/nov/26/eu-leaders-braced-for-clashes-over-ukraine-aid-at-budget-talks",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-26T17:51:17+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "b158ddd83fcdef71f953883a664290229158bd51",
-      "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-      "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countriesSpain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to succe…",
-      "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-26T17:50:54+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "defeating his rival candidate Klaas Knot, the former head of the Dutch central bank"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-07T22:39:50Z"
+  "last_updated": "2026-12-08T21:15:13Z"
 }

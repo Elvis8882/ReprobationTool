@@ -1,16 +1,27 @@
 {
   "country": "SA",
-  "score": 20,
+  "score": 21,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 3,
-  "sources": 275,
+  "trend": 1,
+  "sources": 273,
   "sentiment": {
     "positive": 22,
     "neutral": 131,
-    "negative": 124
+    "negative": 122
   },
   "latest_articles": [
+    {
+      "id": "36a57506c03d1d8664eb499ba4f4e5ad601788fe",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routesIn mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was wai…",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-08T05:00:51+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "‘My goal is to get to Saudi Arabia’"
+    },
     {
       "id": "7d4038d40e2e13861742cafd1e2f9fc194658086",
       "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
@@ -219,19 +230,8 @@
       "sentiment": "positive",
       "confidence": 0.6,
       "evidence": "The Saudi-backed Yemeni government"
-    },
-    {
-      "id": "32626707c81e6f583de58475c45cf7056b88dba7",
-      "title": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
-      "summary": "This has been the second attack by the Iran-backed group in six days on the tower, although the previous attack did not cause any casualties.",
-      "url": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-11-25T02:36:43+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-07T22:39:50Z"
+  "last_updated": "2026-12-08T21:15:13Z"
 }

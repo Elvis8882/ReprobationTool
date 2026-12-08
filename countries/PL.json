@@ -1,16 +1,37 @@
 {
   "country": "PL",
-  "score": 77,
+  "score": 78,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 169,
+  "trend": 1,
+  "sources": 167,
   "sentiment": {
-    "positive": 11,
-    "neutral": 125,
+    "positive": 12,
+    "neutral": 122,
     "negative": 33
   },
   "latest_articles": [
+    {
+      "id": "73f55bcd619db33d0d67dad283f473053f85ae14",
+      "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "summary": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-08T17:23:03+00:00",
+      "sentiment": "positive",
+      "confidence": 0.8,
+      "evidence": "Russia Poses a Threat to All of Europe"
+    },
+    {
+      "id": "a07b7ed79bb2a98d73f8d5947f51b9cd65fca0b3",
+      "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services",
+      "summary": "European Commission said Amazon Web Services (AWS) and Microsoft Azure would face tougher obligations",
+      "url": "https://www.ndtv.com/world-news/amazon-microsoft-face-tougher-eu-rules-for-cloud-computing-services-12433599#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-08T09:10:30+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "e70a7273860411f927a4baafcf76a9c9d522350c",
       "title": "Economics Committee backs EU-level supervision for, and integration | Actualité | Parlement européen - European Parliament",
@@ -196,29 +217,8 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "Russian missiles crashed onto Polish territory."
-    },
-    {
-      "id": "43bdbf3bb830c317b576ec28554041f5e5964216",
-      "title": "Latvia lodges a protest with the Russian Federation regarding the consequences of its war of aggression against Ukraine and violations of the airspace of European Union and NATO member states - Ārlietu ministrija",
-      "summary": "Latvia lodges a protest with the Russian Federation regarding the consequences of its war of aggression against Ukraine and violations of the airspace of European Union and NATO member states&nbsp;&nbsp;Ārlietu ministrij…",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcWNOTjAtT1Y0VFlHWE9QdkZzNV9oelRzdW5Hb3JxNTlRdmNPX0JyYzRZTGtCTlpWVXlaaDRRR25Zb3NwaW8wMzl1VHhtZGxlaTlKU1JNQnZEb1B0THpDTTZhblVvUFRQZG9OVTFrbHFESnljYmN6Mko4NTJKOW0zek5yQ2hteUNEbnFZd3V6QS1LU3V4RHBmUzlubW9Wci1ITWFvWHFwWnV2ZnM0SmhncV9yZGhZZGVHdkRoTFF1QzMxcGhQYlRTYTFFbXBWWWcwcVBoQlVybDE3WnlCTFozVm90Vm5hUDVpZGJVdTdyRnl4NFdhOVE4dDNPVm04VTRfeG5EN21wY1JweUxObTZ1TUdEMFlZb015TGZwbFptbw?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-11-23T18:57:13+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
-    },
-    {
-      "id": "6ce3a108ac4bcdbe387de95de6709e82f06619e1",
-      "title": "Russian diplomat summoned yet again by Latvia over ongoing aggression",
-      "summary": "On 23rd November 2026, the Chargé d’Affaires ad interim of the Russian Embassy in Rīga was summoned to the Ministry of Foreign Affairs to lodge a protest with the Russian Federation over the consequences of its war of ag…",
-      "url": "https://eng.lsm.lv/article/politics/diplomacy/23.11.2026-russian-diplomat-summoned-yet-again-by-latvia-over-ongoing-aggression.a673122/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "source": "LSM (English)",
-      "published_at": "2026-11-23T17:32:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-07T22:39:50Z"
+  "last_updated": "2026-12-08T21:15:13Z"
 }
