@@ -1,39 +1,28 @@
 {
   "country": "MD",
-  "score": 55,
-  "score_label": "Negative",
-  "assessment": "High negative coverage",
-  "trend": 0,
-  "sources": 2,
+  "score": 100,
+  "score_label": "No Commentary",
+  "assessment": "Mostly neutral/positive coverage",
+  "trend": 45,
+  "sources": 1,
   "sentiment": {
-    "positive": 0,
-    "neutral": 1,
-    "negative": 1
+    "positive": 1,
+    "neutral": 0,
+    "negative": 0
   },
   "latest_articles": [
     {
-      "id": "13b238d95246bc10a1afcc49185bded8c2ad1151",
-      "title": "Russian Drone Incursion Delayed Zelensky Flight to Oslo, Moldova Says",
-      "summary": "An airspace closure delayed the Ukrainian leader’s trip between Moldova and Norway, officials said. They did not confirm a claim by Norway’s prime minister that a drone had “almost hit” the plane.",
-      "url": "https://www.nytimes.com/2026/09/10/world/europe/zelensky-plane-drone-moldova.html",
-      "source": "NYT > World News",
-      "published_at": "2026-09-10T12:35:12+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Moldova Says"
-    },
-    {
-      "id": "8ad3cd17c81309d76a6963a3377bc55c22fb4870",
-      "title": "Plane carrying Zelensky threatened by drone in Moldova, Norway’s premier says",
-      "summary": "The Ukrainian president was on his way to the funeral of Norway’s King Harald.",
-      "url": "https://www.washingtonpost.com/world/2026/09/09/plane-carrying-zelensky-threatened-by-drone-moldova-norways-premier-says/",
-      "source": "World (Washington post)",
-      "published_at": "2026-09-09T23:03:39+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Plane carrying Zelensky threatened by drone in Moldova"
+      "id": "341dec2a49313631d9ed979b6da8e7db11e901d1",
+      "title": "In Rīga, Moldovan PM underlines determination to join EU",
+      "summary": "Moldova is determined to join the European Union (EU) during Latvia's presidency of the Council of the EU in 2028, Moldovan Prime Minister Vasile Tofan said during a visit to Riga on Wednesday.",
+      "url": "https://eng.lsm.lv/article/politics/diplomacy/09.12.2026-in-riga-moldovan-pm-underlines-determination-to-join-eu.a675425/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "source": "LSM (English)",
+      "published_at": "2026-12-09T13:48:31+00:00",
+      "sentiment": "positive",
+      "confidence": 0.9,
+      "evidence": "Moldovan PM underlines determination to join EU"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-08T21:15:13Z"
+  "last_updated": "2026-12-09T23:58:35Z"
 }

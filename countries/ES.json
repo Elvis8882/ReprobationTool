@@ -1,16 +1,37 @@
 {
   "country": "ES",
-  "score": 71,
+  "score": 72,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
+  "trend": 1,
   "sources": 294,
   "sentiment": {
     "positive": 11,
-    "neutral": 239,
-    "negative": 46
+    "neutral": 240,
+    "negative": 45
   },
   "latest_articles": [
+    {
+      "id": "341dec2a49313631d9ed979b6da8e7db11e901d1",
+      "title": "In Rīga, Moldovan PM underlines determination to join EU",
+      "summary": "Moldova is determined to join the European Union (EU) during Latvia's presidency of the Council of the EU in 2028, Moldovan Prime Minister Vasile Tofan said during a visit to Riga on Wednesday.",
+      "url": "https://eng.lsm.lv/article/politics/diplomacy/09.12.2026-in-riga-moldovan-pm-underlines-determination-to-join-eu.a675425/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "source": "LSM (English)",
+      "published_at": "2026-12-09T13:48:31+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "e034f23c7e734d88d15cd931bb80c0f084453858",
+      "title": "Thousands are dying on sea routes to Europe. Migration by boat is surging anyway.",
+      "summary": "As West Africans mourn loved ones lost to the perilous journey at sea, Spain’s Canary Islands have seen record arrivals.",
+      "url": "https://www.washingtonpost.com/world/2026/12/09/thousands-deaths-sea-have-not-stemmed-exodus-senegal-europe/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-09T10:00:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Spain’s Canary Islands have seen record arrivals"
+    },
     {
       "id": "a07b7ed79bb2a98d73f8d5947f51b9cd65fca0b3",
       "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services",
@@ -202,30 +223,8 @@
       "published_at": "2026-11-30T20:54:51+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "dd096f080d40f87271a663146e6800599b74bacc",
-      "title": "What Spain's election means for Europe",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-11-30T19:23:04+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "Spain's election means for Europe"
-    },
-    {
-      "id": "fa737c9a1113c4e5c84b91b0303580f315ff642b",
-      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-      "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next governmentSánchez’s defeat is latest stage of centre left’s vertiginous fall across EUSpanish general elect…",
-      "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-30T17:28:42+00:00",
-      "sentiment": "mixed",
-      "confidence": 0.5,
-      "evidence": "Far-right Vox vows to be ‘decisive force’ in Spain’s future"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-08T21:15:13Z"
+  "last_updated": "2026-12-09T23:58:35Z"
 }
