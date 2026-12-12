@@ -4,13 +4,24 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 209,
+  "sources": 210,
   "sentiment": {
     "positive": 9,
-    "neutral": 164,
+    "neutral": 165,
     "negative": 36
   },
   "latest_articles": [
+    {
+      "id": "2097eebb7e5d2387a59ce52ea3492ce5613bb8eb",
+      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-11T05:01:08+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "Italy’s hard-right prime minister, moved toward the center"
+    },
     {
       "id": "195bba28bd5c6a13c54bf060a972e2abe3c670cf",
       "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
@@ -209,18 +220,8 @@
       "published_at": "2026-11-30T16:23:15+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "a38991a4a6d2e97d4f9e6d53b8cbc4fcb7fe56d5",
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking pa…",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-29T10:00:06+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-11T02:28:11Z"
+  "last_updated": "2026-12-12T02:18:15Z"
 }
