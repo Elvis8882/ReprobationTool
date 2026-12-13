@@ -1,0 +1,41 @@
+{
+  "id": "386abb2203a7653f7d17ed4b339b4239b4283295",
+  "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+  "summary_full": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+  "summary_public": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+  "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+  "published_at": "2026-12-12T18:38:47+00:00",
+  "source": "NYT > World News",
+  "language": "en",
+  "countries_detected": [
+    "RS",
+    "RU",
+    "UA"
+  ],
+  "countries_scored": [
+    "RS",
+    "RU",
+    "UA"
+  ],
+  "sentiment_by_country": {
+    "RS": {
+      "label": "positive",
+      "confidence": 0.8,
+      "evidence": "it’s arms makers still sold to the Ukrainian military"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.7,
+      "evidence": "Serbia has long been allied with Russia"
+    },
+    "UA": {
+      "label": "positive",
+      "confidence": 0.9,
+      "evidence": "sold to the Ukrainian military through intermediaries"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-13T01:01:16+00:00",
+  "processed_at": "2026-12-13T01:01:16+00:00"
+}

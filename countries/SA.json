@@ -1,16 +1,27 @@
 {
   "country": "SA",
-  "score": 27,
+  "score": 28,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 2,
-  "sources": 269,
+  "trend": 1,
+  "sources": 266,
   "sentiment": {
     "positive": 22,
-    "neutral": 136,
-    "negative": 113
+    "neutral": 134,
+    "negative": 112
   },
   "latest_articles": [
+    {
+      "id": "6317c0b4f7d1dfaaf77988f110e8dc6bb5a2f1a9",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+      "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-12T16:03:04+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "The Houthis blamed Saudi Arabia"
+    },
     {
       "id": "8249389d80d770cd192fd4029cd77666bf58faee",
       "title": "Saudi-Led Coalition Intercepts 2 Houthi Missiles Fired At Riyadh",
@@ -219,19 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.3,
       "evidence": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis"
-    },
-    {
-      "id": "89a758bd0c0fb838bb84fe073f5bb774cf0f05d3",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-11-28T06:00:01+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-12T02:18:15Z"
+  "last_updated": "2026-12-13T01:01:16Z"
 }
