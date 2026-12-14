@@ -4,13 +4,34 @@
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 272,
+  "sources": 273,
   "sentiment": {
     "positive": 29,
-    "neutral": 171,
+    "neutral": 172,
     "negative": 72
   },
   "latest_articles": [
+    {
+      "id": "b76554d23a8f794c0a9ce267bf03e7c6213c9c66",
+      "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+      "summary": "The surge by David Lisnard has added a plot twist to a race that will decide the successor of Emmanuel Macron and the fate of a pillar of the European Union.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/mayor-cannes-emerges-wild-card-polarized-french-presidential-race/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-13T18:38:28+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "618304cdee41db69f04af53761b3de1356ba2271",
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-12-13T06:00:01+00:00",
+      "sentiment": "positive",
+      "confidence": 0.8,
+      "evidence": "Germany’s auto slump is helping defense firms find skilled workers"
+    },
     {
       "id": "3a6e8553d07a6d7855ee316f61c7b3f55894b2f8",
       "title": "New Israeli leader picks a new ambassador to Washington",
@@ -205,30 +226,8 @@
       "sentiment": "neutral",
       "confidence": 0.3,
       "evidence": "cost in Germany"
-    },
-    {
-      "id": "e13d28bb6617c5688021e667b3824b98ff9f7fd3",
-      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
-      "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
-      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "source": "NYT > World News",
-      "published_at": "2026-12-08T20:22:01+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Far-Right Party to Govern Part of Germany"
-    },
-    {
-      "id": "d7fc48fc3a4fa7ade0560e64d658ee45f2ee4fc2",
-      "title": "In far-right breakthrough, Germany’s AfD wins control of a regional government",
-      "summary": "Ulrich Siegmund of the far-right, anti-immigrant Alternative for Germany party breached coordinated resistance from other parties to become premier of Saxony-Anhalt state.",
-      "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-08T18:42:00+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Germany’s AfD wins control of a regional government"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-13T01:01:16Z"
+  "last_updated": "2026-12-14T00:40:41Z"
 }

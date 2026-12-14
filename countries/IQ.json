@@ -1,16 +1,27 @@
 {
   "country": "IQ",
-  "score": 60,
-  "score_label": "Caution",
-  "assessment": "Moderate negative coverage",
-  "trend": 0,
+  "score": 61,
+  "score_label": "No Commentary",
+  "assessment": "Mostly neutral/positive coverage",
+  "trend": 1,
   "sources": 26,
   "sentiment": {
     "positive": 2,
-    "neutral": 17,
-    "negative": 7
+    "neutral": 18,
+    "negative": 6
   },
   "latest_articles": [
+    {
+      "id": "01a180bc4fc4a8b09e50baa3f23f8ec311447fe5",
+      "title": "Museum Reopening: Baghdad opens 24 galleries; 10,000 artefacts include returned Gilgamesh tablet",
+      "summary": "Iraq’s National Museum reopened in Baghdad on December 10, unveiling thousands of artefacts after renovations launched in 2024. Among them is the Gilgamesh Dream Tablet, returned from the United States in 2021 after Hobb…",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-3500-year-old-clay-tablet-bought-by-hobby-lobby-in-2014-was-seized-by-us-authorities-and-returned-to-iraq-in-2021-it-is-now-on-display-as-baghdads-national-museum-reopens-with-10000-artefacts/articleshow/136675265.cms",
+      "source": "World News Headlines, Latest International News, World Breaking News - Times of India",
+      "published_at": "2026-12-13T20:20:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "145d90a007ec7e63657888f1780bb0cb7dbff420",
       "title": "An Iraq blast nearly killed him in 2006; now his foundation has helped 20M veterans",
@@ -219,19 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.3,
       "evidence": "Last UK and US troops leave Iraq"
-    },
-    {
-      "id": "3520c8816573c715348124b0d2f7def899870d00",
-      "title": "Explained: How US Controls Iraq's Oil Revenues",
-      "summary": "Iraqi oil revenues remain in the custody of the Federal Reserve Bank of New York.",
-      "url": "https://www.ndtv.com/world-news/explained-how-us-controls-iraqs-oil-revenues-12118033#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-09-30T09:15:43+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "How US Controls Iraq's Oil Revenues"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-13T01:01:16Z"
+  "last_updated": "2026-12-14T00:40:41Z"
 }

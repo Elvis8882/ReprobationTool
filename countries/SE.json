@@ -1,16 +1,37 @@
 {
   "country": "SE",
-  "score": 67,
+  "score": 68,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 2,
+  "trend": 1,
   "sources": 132,
   "sentiment": {
-    "positive": 5,
-    "neutral": 121,
+    "positive": 6,
+    "neutral": 120,
     "negative": 7
   },
   "latest_articles": [
+    {
+      "id": "b76554d23a8f794c0a9ce267bf03e7c6213c9c66",
+      "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+      "summary": "The surge by David Lisnard has added a plot twist to a race that will decide the successor of Emmanuel Macron and the fate of a pillar of the European Union.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/mayor-cannes-emerges-wild-card-polarized-french-presidential-race/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-13T18:38:28+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "43e236b002f3f3d32572188a64b995d36016229c",
+      "title": "Nations build new spy agencies for era of gray-zone attacks and AI upheaval",
+      "summary": "Sweden, Canada and Japan are among countries creating new intelligence agencies or expanding espionage capabilities driven by alarm over Russian aggression.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-13T07:00:00+00:00",
+      "sentiment": "positive",
+      "confidence": 0.7,
+      "evidence": "Sweden, Canada and Japan are among countries creating new intelligence agencies"
+    },
     {
       "id": "195bba28bd5c6a13c54bf060a972e2abe3c670cf",
       "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
@@ -197,29 +218,8 @@
       "published_at": "2026-11-29T10:00:06+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "8d6cdbff6f0d1696073e496dd7366190a7c402b6",
-      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-11-28T16:18:58+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": "government-funded clinic in Sweden is re-assessing people"
-    },
-    {
-      "id": "23bc43eee86fc680b764b3a911b226dd38dafee3",
-      "title": "European Parliament backs Horizon Europe FP10 mandate 458-190 and ECF 386-252 - CASRAI",
-      "summary": "European Parliament backs Horizon Europe FP10 mandate 458-190 and ECF 386-252&nbsp;&nbsp;CASRAIPlenary votes on Horizon Europe and ECF open way to tough trilogue talks&nbsp;&nbsp;Science|BusinessEU research conference pu…",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ja0pnVjFKZ1RsVGNLREU3cmtxUFJIVjU4ZEhyZlRPN3RMdHBoZnlqR1BuMnFBVmJkV2tEdkJRNG54MkgxT19yZDBqMkxuc3ZLUGIyc2R4SGhNTHhOY21SY1NZcHhyckhJR0Y5MDR1VWRVTHJRYkM4TVhrUXNaTEU?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-11-26T23:17:45+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-13T01:01:16Z"
+  "last_updated": "2026-12-14T00:40:41Z"
 }
