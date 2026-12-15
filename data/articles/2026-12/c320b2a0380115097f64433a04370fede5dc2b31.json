@@ -1,0 +1,34 @@
+{
+  "id": "c320b2a0380115097f64433a04370fede5dc2b31",
+  "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+  "summary_full": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+  "summary_public": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+  "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+  "published_at": "2026-12-14T15:00:11+00:00",
+  "source": "International: Top News And Analysis",
+  "language": "en",
+  "countries_detected": [
+    "GB",
+    "RU"
+  ],
+  "countries_scored": [
+    "GB",
+    "RU"
+  ],
+  "sentiment_by_country": {
+    "GB": {
+      "label": "neutral",
+      "confidence": 0.2,
+      "evidence": "did not threaten Britain's energy supply"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.8,
+      "evidence": "Russia ‘almost certainly’ behind energy cyberattack"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-15T06:21:21+00:00",
+  "processed_at": "2026-12-15T06:21:21+00:00"
+}

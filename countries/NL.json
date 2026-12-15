@@ -1,16 +1,27 @@
 {
   "country": "NL",
-  "score": 71,
+  "score": 72,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": -26,
-  "sources": 151,
+  "trend": 1,
+  "sources": 147,
   "sentiment": {
     "positive": 10,
-    "neutral": 132,
-    "negative": 9
+    "neutral": 129,
+    "negative": 8
   },
   "latest_articles": [
+    {
+      "id": "133ee9f847e24f5bd6d6986e2e7849a5c068f7b4",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-12-14T14:32:45+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "evidence": "Dutch Prime Minister Rob Jetten plans to press Donald Trump"
+    },
     {
       "id": "b76554d23a8f794c0a9ce267bf03e7c6213c9c66",
       "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
@@ -208,18 +219,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": ""
-    },
-    {
-      "id": "a38991a4a6d2e97d4f9e6d53b8cbc4fcb7fe56d5",
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking pa…",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-29T10:00:06+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-14T00:40:41Z"
+  "last_updated": "2026-12-15T06:21:21Z"
 }

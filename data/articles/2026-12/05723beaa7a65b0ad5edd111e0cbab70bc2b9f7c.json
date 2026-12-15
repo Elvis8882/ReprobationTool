@@ -1,0 +1,41 @@
+{
+  "id": "05723beaa7a65b0ad5edd111e0cbab70bc2b9f7c",
+  "title": "Blast at Serbian TNT plant feeds Europe’s fears of Russian attacks",
+  "summary_full": "The scale of the deadly explosion and Moscow’s accusation that Serbia has indirectly supplied arms to Ukraine have fueled conjecture about foul play.",
+  "summary_public": "The scale of the deadly explosion and Moscow’s accusation that Serbia has indirectly supplied arms to Ukraine have fueled conjecture about foul play.",
+  "url": "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/",
+  "published_at": "2026-12-14T16:31:21+00:00",
+  "source": "World (Washington post)",
+  "language": "en",
+  "countries_detected": [
+    "RS",
+    "RU",
+    "UA"
+  ],
+  "countries_scored": [
+    "RS",
+    "RU",
+    "UA"
+  ],
+  "sentiment_by_country": {
+    "RS": {
+      "label": "neutral",
+      "confidence": 0.3,
+      "evidence": "Blast at Serbian TNT plant"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.7,
+      "evidence": "Europe’s fears of Russian attacks"
+    },
+    "UA": {
+      "label": "neutral",
+      "confidence": 0.4,
+      "evidence": "supplied arms to Ukraine"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-15T06:21:21+00:00",
+  "processed_at": "2026-12-15T06:21:21+00:00"
+}

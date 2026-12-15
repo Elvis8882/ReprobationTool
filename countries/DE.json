@@ -1,16 +1,27 @@
 {
   "country": "DE",
-  "score": 56,
+  "score": 55,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
-  "sources": 273,
+  "trend": -1,
+  "sources": 270,
   "sentiment": {
     "positive": 29,
-    "neutral": 172,
-    "negative": 72
+    "neutral": 168,
+    "negative": 73
   },
   "latest_articles": [
+    {
+      "id": "7110d02af40818b624b284ac3f6a870e3c91faae",
+      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+      "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across GermanyThe new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional publ…",
+      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-15T06:00:14+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "new far-right leaders of Saxony-Anhalt"
+    },
     {
       "id": "b76554d23a8f794c0a9ce267bf03e7c6213c9c66",
       "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
@@ -215,19 +226,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "anti-German underground"
-    },
-    {
-      "id": "1162ff5bba12885c8f3c55d6da8ed793a8bb5fc0",
-      "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-      "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
-      "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-09T10:27:38+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "cost in Germany"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-14T00:40:41Z"
+  "last_updated": "2026-12-15T06:21:21Z"
 }
