@@ -4,13 +4,35 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 681,
+  "sources": 668,
   "sentiment": {
     "positive": 37,
     "neutral": 200,
-    "negative": 445
+    "negative": 432
   },
   "latest_articles": [
+    {
+      "id": "1278b58704f6f76ef851339e63681da263aa7825",
+      "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+      "summary": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-16T00:01:27+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "ae77796e352f6b42cd61baee404643882ad1330e",
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-12-15T18:04:42+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Iran continues to attack tankers"
+    },
     {
       "id": "17ee7d3ab6aa23e9138ff91eb94dbb957db86ca7",
       "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
@@ -208,30 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.1,
       "evidence": ""
-    },
-    {
-      "id": "3e2ada25346ae6e84db8134fcf697bebd99c6809",
-      "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-      "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threatsBAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance an…",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-11T08:53:06+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "Europe faces increased threats from Russia and Iran"
-    },
-    {
-      "id": "09eea68bc4ad92a6875d99fa0a21932b79efbe7f",
-      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-      "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes Sign up for the Breaking News US emailTrump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive co…",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-11T01:50:48+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "withdraw US forces from Iran conflict"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-15T06:21:21Z"
+  "last_updated": "2026-12-16T04:13:41Z"
 }

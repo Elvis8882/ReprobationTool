@@ -3,14 +3,67 @@
   "score": 55,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": -1,
+  "trend": 0,
   "sources": 270,
   "sentiment": {
     "positive": 29,
-    "neutral": 168,
-    "negative": 73
+    "neutral": 167,
+    "negative": 74
   },
   "latest_articles": [
+    {
+      "id": "af77d43c1310bbdc985bf912112fcdc7f86359fd",
+      "title": "When the Nazis Stole Our Photo Trove",
+      "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-15T22:16:13+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "dd927a81e260fb493d8730c04f8309e767f65a5d",
+      "title": "Tesla gets EU approval for assisted driving system",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-12-15T21:10:18+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "e0e525b01b7915feffb387a6e936452e86ff159f",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-15T17:02:38+00:00",
+      "sentiment": "negative",
+      "confidence": 0.6,
+      "evidence": "AfD premier plans office to organise 'remigration'"
+    },
+    {
+      "id": "282dfed47f229d987eb0a43df1d84b9cf2787657",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German stateSaxony-Anhalt’s far-right government moves to exit public broadcasterRise of the far right in Germany – Kat…",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-15T16:13:42+00:00",
+      "sentiment": "negative",
+      "confidence": 0.7,
+      "evidence": "Far-right AfD leader to set up ‘remigration’ unit"
+    },
+    {
+      "id": "fdf088e354d428e90a94b0fc440224c41cb965eb",
+      "title": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies - Valsts prezidenta kanceleja",
+      "summary": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies&nbsp;&nbsp;Valsts prezidenta kancelejaMilatović: I expect that Montenegro will sit at the table as a full…",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU18yTXdNWm5XUDdFaURvRl82TVhtUkJhbWZpZHBEb2ZXMWFTNEk1MHpmd0RxeldhdlBhcjNSR0RNS0p6Z04xZE1Xd2V6VklrTnYzdFZ2TjhncXV5NC1kS1g4MFpMTzJYYk05OUtxS0R5aEFReFI4S2padmUyRGI3RGNrSlhyUTc5MlVYenZjR3lCOVhjbi1OSzJuLWpWWG9CN1FJLVpGa080TGdZWEsxMEo2NVNoUTh6MjlXNlY0TVJ1N1VVQS1ZU0RfQmpoclY1VEdWWQ?oc=5",
+      "source": "Top stories - Google News",
+      "published_at": "2026-12-15T13:32:57+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "7110d02af40818b624b284ac3f6a870e3c91faae",
       "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
@@ -172,62 +225,8 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "far-right party who’ll be running the German state"
-    },
-    {
-      "id": "59cb96114da341d6cb38acfc5ee18ca246c715eb",
-      "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-      "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should…",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-09T18:07:39+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "first time the far right has won control"
-    },
-    {
-      "id": "6f206875d32358c15191a99434e1f0259b087842",
-      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-      "summary": "This blog is now closed, you can read more on this story hereWe are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans.Kyiv’s ‌top n…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-09T17:10:54+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Merz denies rebels from his party helped far-right AfD"
-    },
-    {
-      "id": "a5eacf5163ec772e3eb3320ae327119251070207",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-12-09T15:45:58+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "far-right AfD takes charge in eastern state"
-    },
-    {
-      "id": "341dec2a49313631d9ed979b6da8e7db11e901d1",
-      "title": "In Rīga, Moldovan PM underlines determination to join EU",
-      "summary": "Moldova is determined to join the European Union (EU) during Latvia's presidency of the Council of the EU in 2028, Moldovan Prime Minister Vasile Tofan said during a visit to Riga on Wednesday.",
-      "url": "https://eng.lsm.lv/article/politics/diplomacy/09.12.2026-in-riga-moldovan-pm-underlines-determination-to-join-eu.a675425/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "source": "LSM (English)",
-      "published_at": "2026-12-09T13:48:31+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "33e049bfe736467a105cfe107e02c94f7524ae69",
-      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-      "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-09T11:42:49+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "anti-German underground"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-15T06:21:21Z"
+  "last_updated": "2026-12-16T04:13:41Z"
 }

@@ -4,13 +4,55 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 207,
+  "sources": 208,
   "sentiment": {
-    "positive": 9,
+    "positive": 10,
     "neutral": 162,
     "negative": 36
   },
   "latest_articles": [
+    {
+      "id": "dd927a81e260fb493d8730c04f8309e767f65a5d",
+      "title": "Tesla gets EU approval for assisted driving system",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "source": "International: Top News And Analysis",
+      "published_at": "2026-12-15T21:10:18+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "8f398f48518fe2f240fe9d0976339c82d4a4d151",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-15T19:32:53+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "6f25ab27603002b1ac2b7dddaac386a21f48d75c",
+      "title": "Europe takes €260m step towards becoming independent space power",
+      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bnEuropean nations have agreed to start developing their first human space flight programme, a decision…",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-15T18:24:28+00:00",
+      "sentiment": "positive",
+      "confidence": 0.8,
+      "evidence": "European nations have agreed to start developing their first"
+    },
+    {
+      "id": "fdf088e354d428e90a94b0fc440224c41cb965eb",
+      "title": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies - Valsts prezidenta kanceleja",
+      "summary": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies&nbsp;&nbsp;Valsts prezidenta kancelejaMilatović: I expect that Montenegro will sit at the table as a full…",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU18yTXdNWm5XUDdFaURvRl82TVhtUkJhbWZpZHBEb2ZXMWFTNEk1MHpmd0RxeldhdlBhcjNSR0RNS0p6Z04xZE1Xd2V6VklrTnYzdFZ2TjhncXV5NC1kS1g4MFpMTzJYYk05OUtxS0R5aEFReFI4S2padmUyRGI3RGNrSlhyUTc5MlVYenZjR3lCOVhjbi1OSzJuLWpWWG9CN1FJLVpGa080TGdZWEsxMEo2NVNoUTh6MjlXNlY0TVJ1N1VVQS1ZU0RfQmpoclY1VEdWWQ?oc=5",
+      "source": "Top stories - Google News",
+      "published_at": "2026-12-15T13:32:57+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "f1bce767e69831228872134bd50202ffc47014f3",
       "title": "'Melodi' Moment From G20: PM Modi, Italy's Meloni Share Selfie",
@@ -179,49 +221,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": ""
-    },
-    {
-      "id": "3bb57dd14eba9e44dc7610d76f5b0e1d97520734",
-      "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
-      "summary": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from warA scything wind blasted flurries of snow across the empty car park. The gates leading to the…",
-      "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-01T16:23:10+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "cdd2730b6368e0dbd4a736599f0b2277876658c9",
-      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-      "summary": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrumIsraeli militants have attacked two Palestinian churches and a monastery in the occupied West Ba…",
-      "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-01T14:14:49+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Italy considering joining boycott"
-    },
-    {
-      "id": "d8fefa31c19bcee526b269890730381f77e775a3",
-      "title": "Latvia has the EU's highest HIV death rate by far / Article - LSM",
-      "summary": "Latvia has the EU's highest HIV death rate by far / Article&nbsp;&nbsp;LSMHIV deaths in the EU halved over the past decade&nbsp;&nbsp;European Commission",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlNBRGJ5Uk96YXlPNVhQSnJMbWxMaF9idmlMWkFmSVh2X3FJZVpFNzFOWjNTR2lIMXV5OXFoOEMwbWNBVFVBSVBNdTdCRWZJU3dxZmNSSDl5cjRCdUJ6cVVuREFXdmJDWmRnRkxrbGo2UUpfMGJ0RkhIWmdqNERwNGthWmZMb090ZTFQWEJfU3VWeHBncVRTbDJlWHNXVUQ4aThFaHRXalhjRTVSZjRz?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-01T00:03:32+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "e464766325ab092decc187404a0eebb3c8e7a627",
-      "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
-      "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-freeGet our daily political email, free app or daily news podcastThe Greens will help the Albanese government secure its $10bn-a-year free trad…",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-30T20:54:51+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-15T06:21:21Z"
+  "last_updated": "2026-12-16T04:13:41Z"
 }
