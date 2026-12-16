@@ -1,16 +1,38 @@
 {
   "country": "SY",
   "score": 57,
-  "score_label": "Negative",
-  "assessment": "High negative coverage",
+  "score_label": "Caution",
+  "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 27,
+  "sources": 28,
   "sentiment": {
     "positive": 1,
-    "neutral": 13,
-    "negative": 14
+    "neutral": 15,
+    "negative": 13
   },
   "latest_articles": [
+    {
+      "id": "1095e6566eacb5aa642e415dbcd1a510825579a9",
+      "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN siteThe Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN po…",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-16T16:58:54+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Syrian government condemns ‘blatant attack’ on UN site"
+    },
+    {
+      "id": "9acbcce4fb95c328bf32ec3735ac0e68f1297bce",
+      "title": "At least 2 dead after Israel says it accidentally struck U.N. facility in Syria",
+      "summary": "The Syrian Foreign Ministry condemned the incident and called for the withdrawal of Israeli forces from Syrian territory.",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-16T15:43:15+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "The Syrian Foreign Ministry condemned"
+    },
     {
       "id": "7776b9a27a7f93aebca35ee286d779d80c5376ee",
       "title": "Two years after Assad, optimism gives way to realism in Syria",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.7,
       "evidence": "Jordan attacks militants in Syria in retaliation for church attack"
-    },
-    {
-      "id": "64542f3c2752543654eafb103dbbd5c9939bfacd",
-      "title": "US and Lebanon protecting wanted Syrian general, BBC finds",
-      "summary": "Bassam al-Hassan is being sheltered in return for information - including about abducted US reporter Austin Tice.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dldewl5gwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-10-08T05:00:44+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.5,
-      "evidence": "US and Lebanon protecting wanted Syrian general"
-    },
-    {
-      "id": "1a1a72ab8b1775983d4e3cb5b1aa8d8b3ae9eee4",
-      "title": "Opinion: Opinion | flydubai Hijack, And How Syria's Descent Into 'Jihadism' Has Now Become Everyone's Problem",
-      "summary": "Al Hammimi, the Omani pilot who tried to crash a plane with 175 passengers on September 30, is a symptom of Syria's long-raging sectarian and extremist fire that has now reached far beyond Syria's borders.",
-      "url": "https://www.ndtv.com/opinion/flydubai-hijack-and-how-syrias-jihadist-descent-has-now-become-everyones-problem-12150112#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-10-07T08:03:08+00:00",
-      "sentiment": "negative",
-      "confidence": 0.9,
-      "evidence": "Syria's Descent Into 'Jihadism' Has Now Become Everyone's Problem"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-16T04:13:41Z"
+  "last_updated": "2026-12-16T19:23:22Z"
 }

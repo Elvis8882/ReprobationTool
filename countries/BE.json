@@ -1,16 +1,27 @@
 {
   "country": "BE",
-  "score": 80,
+  "score": 81,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 135,
+  "trend": 1,
+  "sources": 132,
   "sentiment": {
-    "positive": 12,
-    "neutral": 118,
+    "positive": 13,
+    "neutral": 114,
     "negative": 5
   },
   "latest_articles": [
+    {
+      "id": "e938aa1bc253acf4ec049fffdcf914a07e2da49c",
+      "title": "India-EU Trade Deal Live Updates: PM Modi Signs \"Mother Of All Deals\" In Brussels",
+      "summary": "The most visible benefit could come from products imported from Europe",
+      "url": "https://www.ndtv.com/world-news/india-eu-trade-deal-live-updates-pm-narendra-modi-lands-in-belgium-to-sign-mother-of-all-deals-fta-signing-tariff-cuts-12473306#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-16T16:58:51+00:00",
+      "sentiment": "positive",
+      "confidence": 0.8,
+      "evidence": "PM Modi Signs \"Mother Of All Deals\" In Brussels"
+    },
     {
       "id": "dd927a81e260fb493d8730c04f8309e767f65a5d",
       "title": "Tesla gets EU approval for assisted driving system",
@@ -211,19 +222,8 @@
       "published_at": "2026-12-07T18:44:02+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "fce34e2ea3a48a6b5c1eeda0b9236e201c088839",
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on SundayAn investigation has been launched after a woman serving 30 years for the murder of her husband escaped a pri…",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-07T18:30:23+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": ""
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-16T04:13:41Z"
+  "last_updated": "2026-12-16T19:23:22Z"
 }
