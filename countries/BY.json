@@ -1,16 +1,27 @@
 {
   "country": "BY",
-  "score": 83,
+  "score": 82,
   "score_label": "Negative",
   "assessment": "High negative coverage",
-  "trend": 0,
-  "sources": 36,
+  "trend": -1,
+  "sources": 37,
   "sentiment": {
     "positive": 2,
     "neutral": 12,
-    "negative": 22
+    "negative": 23
   },
   "latest_articles": [
+    {
+      "id": "a1f2e364ff99331225a9e0e27d13350fc7733b98",
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from RussiaUkraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month…",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-19T18:33:48+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "fled to Belarus suspected of bringing vehicle into Ukraine"
+    },
     {
       "id": "4d17d6884b4f732bf6a800a2c0c045382d8277cd",
       "title": "Latvia Has No Plans to Extend Operation on Belarusian Border - REFORM.news",
@@ -219,19 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "not allow Russian or Belarusian athletes to compete"
-    },
-    {
-      "id": "94ca6c8aa28d0df11d1355aafa7a01438239e64a",
-      "title": "Threats at Latvia's border persist – Interior Ministry proposes extending enhanced border security measures - Baltic News Network",
-      "summary": "Threats at Latvia's border persist – Interior Ministry proposes extending enhanced border security measures&nbsp;&nbsp;Baltic News NetworkLatvia proposes extending Belarus border regime until June 2027&nbsp;&nbsp;UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTdoZHFya2FjcFVHTjJocC1xY2JtYi1FQVdtMmR3U1F2SVFWM0pxbV9wVXNwTGd2QVRzNndRdTBSODRLQmljMlZwMTBPdGh6ZWZId0JZdjNUNktmekxjbXZBV0dFMUo2d2lReUJmajFtNlZLUjhMYkpRc1B1QVpLWkFQMGsxQWZDWldxZ2NtaXRHSDhsWV84QkFOS1RkclFUSEhwanVSU1JGcVRZVTB6WmNXTWlhY0JLSW52clVaQmhTeXRqNmVCdGRTa004ZDFoLWx6N09kVm4?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-11-12T07:35:37+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Threats at Latvia's border persist... extending Belarus border regime"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-19T14:56:12Z"
+  "last_updated": "2026-12-20T15:09:38Z"
 }

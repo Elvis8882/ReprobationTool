@@ -4,13 +4,90 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 871,
+  "sources": 867,
   "sentiment": {
     "positive": 38,
-    "neutral": 172,
-    "negative": 661
+    "neutral": 170,
+    "negative": 659
   },
   "latest_articles": [
+    {
+      "id": "9db0a3b13ae96974485023b51952b79c080a510e",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontlineUkraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in thre…",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-20T13:30:12+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "Moscow was seeking to aggressively heighten tensions"
+    },
+    {
+      "id": "b522f7425f7b0bdd16dd29e19843bfa2050e5dbf",
+      "title": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report",
+      "summary": "Serbian authorities have not announced a cause of the blast.",
+      "url": "https://www.ndtv.com/world-news/us-intelligence-blames-russian-spy-agency-for-serbia-factory-blast-that-killed-16-report-12489072#publisher=newsstand",
+      "source": "NDTV News - World-news",
+      "published_at": "2026-12-20T02:54:28+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "US Blames Russian Spy Agency For Serbia Factory Blast"
+    },
+    {
+      "id": "bf4e51de5e426756c0f9437403e10532faa309f4",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-20T02:00:53+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "alleged that US officials blame Russian spies"
+    },
+    {
+      "id": "642429d1588786398e61ec7df06ba147ef6e5559",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-19T20:04:12+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "a1f2e364ff99331225a9e0e27d13350fc7733b98",
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from RussiaUkraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month…",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-19T18:33:48+00:00",
+      "sentiment": "negative",
+      "confidence": 0.95,
+      "evidence": "orders of Russian intelligence services before fleeing"
+    },
+    {
+      "id": "30f7927c11b32dd36df19ff676e6e7a7fca09fb3",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-19T18:17:53+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "effort by Russia to drive a wedge"
+    },
+    {
+      "id": "19d5fb45d90ccc69c0ed86e2cf0d79fe6fe46988",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-19T17:22:40+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "attacking three cargo ships in Nato country's waters"
+    },
     {
       "id": "57c02ef380e964266cc1a7df9eae604a5c0d74e8",
       "title": "7 soldiers killed in fire at Russian military hospital in Volgograd",
@@ -54,6 +131,17 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "Russia’s ‘shadow tanker’"
+    },
+    {
+      "id": "9f4c65a9309d4a75108279b3d260f050946f2df3",
+      "title": "Russian BITs chill EU regulation as Fridman and Usmanov removed from EU’s Russia sanctions list - International Institute for Sustainable Development",
+      "summary": "Russian BITs chill EU regulation as Fridman and Usmanov removed from EU’s Russia sanctions list&nbsp;&nbsp;International Institute for Sustainable DevelopmentIs the ISDS threat against EU sanctions overblown? Mikhail Fri…",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZUUzTW5aSjFtMWxzSDVOLWdzRDVpWjVnWjBsLXJwNXpkSDlRUnNneTB6NGY2bWRFMFZ0WHhIR2w1WGh0XzVZd0g5aXJnaWxHemRmcWROVFpqMkoyQzVVX21JakpjT3lYanhoLXVDTUpqbWJTQ2hicWY0cVRwalBQWFc5MTBxbjh4RU1CR1dBdXVBbWRwams4RG0ybkNnUnIwMGdqLUZFN1Z4bVZFUXcyYm1VdjNmODVpanhsaEM0bU5xelIzeWl2QUV6OA?oc=5",
+      "source": "Top stories - Google News",
+      "published_at": "2026-12-18T17:38:08+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
     },
     {
       "id": "2701213623f7c2529aadd163a6c8dbd0acf258b1",
@@ -142,96 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.9,
       "evidence": "Europe Struggles to Stop Russia’s Shadow War"
-    },
-    {
-      "id": "b05031dbfdf2e1cd0e6a7f1395a9c90c1650afe9",
-      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasionSteve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they over…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-18T05:00:03+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Russia’s invasion"
-    },
-    {
-      "id": "79d38ca24254040ac02354815f98504737ceb491",
-      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-17T17:33:46+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "Trump Keeps Siding With Russia"
-    },
-    {
-      "id": "c39316ade315e40423265c98c2e308b603a770b3",
-      "title": "Baltic Sea states compile damage caused by Russian hybrid attacks - The Baltic Times",
-      "summary": "Baltic Sea states compile damage caused by Russian hybrid attacks&nbsp;&nbsp;The Baltic Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR091cnJCRFJxamRtQWpIWFNQcmlDdURnZmNrQUJCakpYb3ZjajBIY2MzOFE0Ym02dXJOcHdoQk5qQm9QU2pRRXpLamotNnp2WndGQ0NYUkdRLTMwNnM0OHk5NGVBNk9UZzhHTk5iOVE4MEZnVDVob1ptalpLWjRVWlNvWjAydUxmbGVKUUtCM2lMQWdwUkN5S1BB?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-17T15:11:08+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Russian hybrid attacks"
-    },
-    {
-      "id": "c10984618c59d16ec0b6f4a90d769fceef3381d6",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-12-17T14:55:05+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "taking Russia's side"
-    },
-    {
-      "id": "8e995923290c93b36783b5065b533ddfd8152223",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individualsUkraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-17T14:54:44+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "EU formalises 22nd sanctions package against Russia"
-    },
-    {
-      "id": "226bab1db20fdd86aa2cc898db1804065cdb37bc",
-      "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources",
-      "summary": "The high-level meeting took place after the India-EU Leaders' meeting",
-      "url": "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-12-17T13:23:35+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "India's 3-Part Russia-Ukraine Peace Proposal"
-    },
-    {
-      "id": "d41065978a11a76a85ba5deab723009769d239d6",
-      "title": "Riga strips pensioners with Russian and Belarusian citizenship of free public transit privileges starting January 1 - Meduza",
-      "summary": "Riga strips pensioners with Russian and Belarusian citizenship of free public transit privileges starting January 1&nbsp;&nbsp;MeduzaPensioners from Russia and Belarus will no longer be able to ride Riga’s public transpo…",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzNZSDdlcEZnNmVtUVNOUVhESUZrT1IzUjFGOXdrVFNZM3g1ZmhmUDlvRGxPOUM1V1JYeWpmZTJPU0RWZ2pteHJWN0JIdmxRd0Q3MG14LWFzTTE2cWF2VVduX2UwRVBXQ2xqOTBEQnNXeGRpanVuejU3OGZacGxnb2ptcXhNa1dRSlU3R2tHbDRzb2Y5aFpvUEM1MlRBd1FHQVA1RmdLMTdhZzN4bGZYd280N3NWWjAzM3NmVXZUNXAxTWVqSTl3bDFjOWtqdVBMY0pmNGJhLUdfUEZMMDlMSTJtaGdhVEHSAewBQVVfeXFMUDJxVDh6NVdrN1oxZnlTc1lCSXI1NmkyNXNkbWw0dkZfUi1hSTgyQ3lCUGhoM3Z1Q1lBejFMcUF1TFdIbUtkSGdHTXRqX2RKMFhYR0JtZ1VESlJQeG5WZVI0dy12WWJPWXMwS3cxZU1jTFVtbVRaaTZzYU41MmNMSEZHWEItM3R6SlFsaXBVTWdjaGp2NjJPQjB1VzFrQWkyVDZZaU95bkttOVRHNWN4TmxCMFl2dXF4aWNzYzhoWmNxZWJCMEdKTE1OMUpSSktkLUdFaVNfRk1kbi00R1ZpaGFFb09CcjMwYlJhZGk?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-17T12:41:00+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
-    },
-    {
-      "id": "721e672624655a78e51261c4d725be9c649086a2",
-      "title": "U.S. Army officer accused of sending spy offer to Russia — by mail",
-      "summary": "The lieutenant colonel’s alleged use of an envelope and stamp to offer his services to Moscow struck experts as a throwback to a bygone era of analog espionage.",
-      "url": "https://www.washingtonpost.com/world/2026/12/17/us-army-officer-accused-sending-spy-offer-russia-by-mail/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "sentiment": "negative",
-      "confidence": 0.6,
-      "evidence": "sending spy offer to Russia"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-19T14:56:12Z"
+  "last_updated": "2026-12-20T15:09:38Z"
 }
