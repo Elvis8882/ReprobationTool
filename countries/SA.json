@@ -1,16 +1,27 @@
 {
   "country": "SA",
-  "score": 44,
+  "score": 47,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 0,
-  "sources": 217,
+  "trend": 3,
+  "sources": 210,
   "sentiment": {
-    "positive": 15,
-    "neutral": 120,
-    "negative": 84
+    "positive": 14,
+    "neutral": 119,
+    "negative": 79
   },
   "latest_articles": [
+    {
+      "id": "1275fdb724419397a1f141dba46f74c7d5a9b944",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-21T09:28:34+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "UK warns Saudi Arabia that diplomats must obey law"
+    },
     {
       "id": "637404de12c4f565d89d91c11234697c18d15c31",
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -219,19 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.1,
       "evidence": ""
-    },
-    {
-      "id": "79e6a29c5f8fce1f56a8a5b0297049e4271b84b8",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-12-03T19:10:57+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Saudi exercise"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }

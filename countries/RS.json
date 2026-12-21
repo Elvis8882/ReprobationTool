@@ -1,16 +1,38 @@
 {
   "country": "RS",
-  "score": 76,
+  "score": 100,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 54,
+  "trend": 24,
+  "sources": 56,
   "sentiment": {
-    "positive": 12,
-    "neutral": 35,
+    "positive": 13,
+    "neutral": 36,
     "negative": 7
   },
   "latest_articles": [
+    {
+      "id": "143a2ec0a7049fed27dad8577fdd73792e13fe99",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-21T13:08:30+00:00",
+      "sentiment": "positive",
+      "confidence": 0.7,
+      "evidence": "European investigators to help Serbia establish cause of deadly explosion"
+    },
+    {
+      "id": "75d2336ab0447f9c0b4d556e0a4d8d3c765c6a7e",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosi…",
+      "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-21T12:49:50+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "b522f7425f7b0bdd16dd29e19843bfa2050e5dbf",
       "title": "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report",
@@ -208,30 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "Serbia explosion survivors describe waking to screams"
-    },
-    {
-      "id": "386abb2203a7653f7d17ed4b339b4239b4283295",
-      "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
-      "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-12T18:38:47+00:00",
-      "sentiment": "positive",
-      "confidence": 0.8,
-      "evidence": "it’s arms makers still sold to the Ukrainian military"
-    },
-    {
-      "id": "2b6382a67b51895063d786b3649e6ef19c5e749a",
-      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’Full report from SerbiaIn pictures: scenes of devastation after the blasts‘We lost everything’: survivors recount explosionsThis drone foota…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-12T17:59:59+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "huge blasts at Serbian explosives factory"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }

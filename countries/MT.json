@@ -4,13 +4,23 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 85,
+  "sources": 83,
   "sentiment": {
     "positive": 2,
-    "neutral": 83,
+    "neutral": 81,
     "negative": 0
   },
   "latest_articles": [
+    {
+      "id": "f26913ba9b75a08ddefe9f2907005124b9374e23",
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-21T08:45:38+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "54b5516cbafef6e2ef6ee5fee55f08d3af5443a0",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features' - BBC",
@@ -200,18 +210,8 @@
       "published_at": "2026-11-26T17:51:17+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "d40c4cd224002a898cdc1406e6c9ba2992164117",
-      "title": "Net Migration To UK Falls To 77,000, Lowest Since 1997 Apart From Covid Years",
-      "summary": "The fall was mainly driven by lower migration by non-European Union nationals",
-      "url": "https://www.ndtv.com/world-news/uk-says-net-immigration-lowest-since-1997-apart-from-covid-years-12380240#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-11-26T11:56:33+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }

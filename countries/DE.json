@@ -1,16 +1,37 @@
 {
   "country": "DE",
-  "score": 62,
+  "score": 63,
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
-  "trend": 3,
-  "sources": 260,
+  "trend": 1,
+  "sources": 257,
   "sentiment": {
     "positive": 32,
-    "neutral": 161,
-    "negative": 67
+    "neutral": 160,
+    "negative": 65
   },
   "latest_articles": [
+    {
+      "id": "f26913ba9b75a08ddefe9f2907005124b9374e23",
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-21T08:45:38+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "c5b9c64c528f3f0863fe8bb42b53dd4f93e2140c",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incidentHow long can organisations keep your data, and should you be concerned?Eurostar has been hit by a cyb…",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-21T08:31:35+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Eurostar has been hit by a cyber-attack"
+    },
     {
       "id": "0eafd7caf539801b5876a8980ca093ec73671431",
       "title": "Latvia wants to abandon Rheinmetall project. Estonia has already said no - Defence24.com",
@@ -206,29 +227,8 @@
       "sentiment": "positive",
       "confidence": 0.9,
       "evidence": "Germany’s Quantum Frontline Industries delivers 10,000 Linza 3.0 drones to Ukraine"
-    },
-    {
-      "id": "af77d43c1310bbdc985bf912112fcdc7f86359fd",
-      "title": "When the Nazis Stole Our Photo Trove",
-      "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-15T22:16:13+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": ""
-    },
-    {
-      "id": "dd927a81e260fb493d8730c04f8309e767f65a5d",
-      "title": "Tesla gets EU approval for assisted driving system",
-      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-15T21:10:18+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }

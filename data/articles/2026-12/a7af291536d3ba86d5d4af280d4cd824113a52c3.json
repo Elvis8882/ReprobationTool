@@ -1,0 +1,41 @@
+{
+  "id": "a7af291536d3ba86d5d4af280d4cd824113a52c3",
+  "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+  "summary_full": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+  "summary_public": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+  "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+  "published_at": "2026-12-21T10:01:18+00:00",
+  "source": "NYT > World News",
+  "language": "en",
+  "countries_detected": [
+    "IR",
+    "RU",
+    "UA"
+  ],
+  "countries_scored": [
+    "IR",
+    "RU",
+    "UA"
+  ],
+  "sentiment_by_country": {
+    "IR": {
+      "label": "negative",
+      "confidence": 0.9,
+      "evidence": "help Moscow acquire weapons and technology"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.9,
+      "evidence": "war against Ukraine"
+    },
+    "UA": {
+      "label": "positive",
+      "confidence": 0.8,
+      "evidence": "war against Ukraine"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-21T18:46:22+00:00",
+  "processed_at": "2026-12-21T18:46:22+00:00"
+}

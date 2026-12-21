@@ -4,13 +4,23 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 133,
+  "sources": 130,
   "sentiment": {
     "positive": 5,
-    "neutral": 118,
+    "neutral": 115,
     "negative": 10
   },
   "latest_articles": [
+    {
+      "id": "f26913ba9b75a08ddefe9f2907005124b9374e23",
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-21T08:45:38+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
     {
       "id": "54b5516cbafef6e2ef6ee5fee55f08d3af5443a0",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features' - BBC",
@@ -204,18 +214,8 @@
       "sentiment": "neutral",
       "confidence": 0.3,
       "evidence": ""
-    },
-    {
-      "id": "a38991a4a6d2e97d4f9e6d53b8cbc4fcb7fe56d5",
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking pa…",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-29T10:00:06+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }

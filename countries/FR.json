@@ -4,13 +4,78 @@
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 540,
+  "sources": 535,
   "sentiment": {
     "positive": 40,
-    "neutral": 321,
-    "negative": 181
+    "neutral": 318,
+    "negative": 179
   },
   "latest_articles": [
+    {
+      "id": "a8aef53307c507115803aac2f16451701e041697",
+      "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+      "summary": "Philip Young given 24-year minimum term, with four others he invited to family home also jailed and a fifth to be sentencedA woman who was raped and sexually abused by her ex-husband and strangers he had recruited online…",
+      "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-21T17:40:46+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
+    {
+      "id": "35a3fe00faaa73f6e5064a8430110e386b264ee0",
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-21T17:38:13+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "The case echoed that of Gisèle Pelicot in France."
+    },
+    {
+      "id": "b61202da7aa748368064a851b43d8adc730af8fa",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in GazaA 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this win…",
+      "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-21T14:31:15+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.3,
+      "evidence": "France’s foreign minister made a symbolic entry to Gaza"
+    },
+    {
+      "id": "f26913ba9b75a08ddefe9f2907005124b9374e23",
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-21T08:45:38+00:00",
+      "sentiment": "neutral",
+      "sentiment_fallback": true
+    },
+    {
+      "id": "c5b9c64c528f3f0863fe8bb42b53dd4f93e2140c",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incidentHow long can organisations keep your data, and should you be concerned?Eurostar has been hit by a cyb…",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-21T08:31:35+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Eurostar has been hit by a cyber-attack"
+    },
+    {
+      "id": "2c881062a6172dc3773afbaa9f34a0180f0b3462",
+      "title": "French police arrest hundreds as mass protests disrupt Christmas season",
+      "summary": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+      "url": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-20T18:05:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
     {
       "id": "f3bdfa281ebe1e6ff8d4820b52675fda8009c0a2",
       "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
@@ -162,72 +227,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "register one from France"
-    },
-    {
-      "id": "dd927a81e260fb493d8730c04f8309e767f65a5d",
-      "title": "Tesla gets EU approval for assisted driving system",
-      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-15T21:10:18+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "fdf088e354d428e90a94b0fc440224c41cb965eb",
-      "title": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies - Valsts prezidenta kanceleja",
-      "summary": "President of Latvia: Latvia-Montenegro NATO cooperation is a clear manifestation of NATO solidarity between allies&nbsp;&nbsp;Valsts prezidenta kancelejaMilatović: I expect that Montenegro will sit at the table as a full…",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU18yTXdNWm5XUDdFaURvRl82TVhtUkJhbWZpZHBEb2ZXMWFTNEk1MHpmd0RxeldhdlBhcjNSR0RNS0p6Z04xZE1Xd2V6VklrTnYzdFZ2TjhncXV5NC1kS1g4MFpMTzJYYk05OUtxS0R5aEFReFI4S2padmUyRGI3RGNrSlhyUTc5MlVYenZjR3lCOVhjbi1OSzJuLWpWWG9CN1FJLVpGa080TGdZWEsxMEo2NVNoUTh6MjlXNlY0TVJ1N1VVQS1ZU0RfQmpoclY1VEdWWQ?oc=5",
-      "source": "Top stories - Google News",
-      "published_at": "2026-12-15T13:32:57+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
-    },
-    {
-      "id": "002c3392aab030dd9f4de5339c46bbb9a9a3e69b",
-      "title": "Letting children taste alcohol linked to greater risk of unsupervised drinking later on",
-      "summary": "Children given sip of alcohol before age of 13 more likely to drink without parental permission in adolescence, study findsIs it OK to offer the children a sip of sherry at Christmas or a drop of champagne on New Year’s…",
-      "url": "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-15T06:00:15+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "The French have been doing it for centuries."
-    },
-    {
-      "id": "b76554d23a8f794c0a9ce267bf03e7c6213c9c66",
-      "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
-      "summary": "The surge by David Lisnard has added a plot twist to a race that will decide the successor of Emmanuel Macron and the fate of a pillar of the European Union.",
-      "url": "https://www.washingtonpost.com/world/2026/12/13/mayor-cannes-emerges-wild-card-polarized-french-presidential-race/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-13T18:38:28+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": ""
-    },
-    {
-      "id": "cadcaf3a360c4523f32bc120eecbed817f13f083",
-      "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-      "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier MileiHe styles himself as a marathon-running, punk-loving, anti-woke and free-market…",
-      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-      "source": "World news - The Guardian",
-      "published_at": "2026-12-13T18:21:36+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
-    },
-    {
-      "id": "7a534ab0fce1103bea3d1322f97048fba0997a45",
-      "title": "'Worried, Afraid': Zelensky Warns Of Risks If France Shifts Ukraine Aid Policy",
-      "summary": "Zelensky acknowledged that the future for French aid is unclear and fraught",
-      "url": "https://www.ndtv.com/world-news/worried-afraid-volodymyr-zelensky-warns-of-risks-if-france-shifts-ukraine-aid-policy-12455870#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-12-12T18:27:55+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "future for French aid is unclear"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-20T15:09:38Z"
+  "last_updated": "2026-12-21T18:46:22Z"
 }
