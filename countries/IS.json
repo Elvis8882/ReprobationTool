@@ -4,13 +4,24 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 1,
+  "sources": 2,
   "sentiment": {
     "positive": 1,
-    "neutral": 0,
+    "neutral": 1,
     "negative": 0
   },
   "latest_articles": [
+    {
+      "id": "e863c54725deb574aad8510ad6fe16588c6485a3",
+      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+      "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-22T16:46:23+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": ""
+    },
     {
       "id": "39c291d4dc466347c4e164e47db66b4dc6ab051f",
       "title": "Forget Anthropic: In Europe, the IPO hype is about a blue lagoon",
@@ -24,5 +35,5 @@
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-22T16:34:49Z"
+  "last_updated": "2026-12-23T16:27:47Z"
 }

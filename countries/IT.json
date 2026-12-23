@@ -4,13 +4,24 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 201,
+  "sources": 200,
   "sentiment": {
     "positive": 9,
-    "neutral": 158,
+    "neutral": 157,
     "negative": 34
   },
   "latest_articles": [
+    {
+      "id": "7fb59d791edd4762cdc91a5c8d089f805316d3f2",
+      "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+      "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-22T18:08:41+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
     {
       "id": "d3ce681ea6063ee94969c5b948a223b2674d95a6",
       "title": "Sicily approves €500-a-month grants for young people who stay on the island",
@@ -211,19 +222,8 @@
       "published_at": "2026-12-10T19:36:16+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "917dd35e21d26070d2e6af65f01c54c0153ccb4f",
-      "title": "U.S. and Italy are going to build the first human habitat on the moon",
-      "summary": "The Italian Space Agency will design the habitat and NASA will deliver it to the lunar surface as part of a broader Moon Base project to build humanity's first outpost beyond Earth.",
-      "url": "https://www.washingtonpost.com/technology/2026/12/10/us-italy-are-going-build-first-home-moon/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-10T13:30:00+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": ""
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-22T16:34:49Z"
+  "last_updated": "2026-12-23T16:27:47Z"
 }

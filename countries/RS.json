@@ -1,16 +1,49 @@
 {
   "country": "RS",
-  "score": 100,
+  "score": 99,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 57,
+  "trend": -1,
+  "sources": 60,
   "sentiment": {
     "positive": 13,
-    "neutral": 37,
-    "negative": 7
+    "neutral": 39,
+    "negative": 8
   },
   "latest_articles": [
+    {
+      "id": "078a77279f9b04e4f90d6894c08e9b9495f6376a",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosionsNearly two months after its historic election win, the Serbian student movement has nominated a former governor of the…",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-23T13:32:58+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": ""
+    },
+    {
+      "id": "3832696834308bb4fe93022bad99344083380bc8",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-23T08:03:46+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "evidence": ""
+    },
+    {
+      "id": "fa49a69fbd3f474d361dde682114062bc9d539e8",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-22T19:28:05+00:00",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "evidence": "explosions near Belgrade killed at least 20 people"
+    },
     {
       "id": "27cd38fd17435a89a12273c837c2ca01b7382725",
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -197,41 +230,8 @@
       "sentiment": "neutral",
       "confidence": 0.1,
       "evidence": ""
-    },
-    {
-      "id": "c854ff9e30b5d5fea0e311df6cc0c19ff10bc26d",
-      "title": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
-      "summary": "The cause of the blast is under investigation, but authorities said nothing was being ruled out, including sabotage.",
-      "url": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-12T22:16:07+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Blast at explosives factory in Serbia"
-    },
-    {
-      "id": "e13ecdf87029ee7beadd2f3442e286bce352362d",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News - World",
-      "published_at": "2026-12-12T21:08:28+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
-    },
-    {
-      "id": "161660ef1c11d08e49003784111c4fbc4e10a77e",
-      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-      "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-12T19:41:30+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Blasts at Serbian Explosives Factory"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-22T16:34:49Z"
+  "last_updated": "2026-12-23T16:27:47Z"
 }

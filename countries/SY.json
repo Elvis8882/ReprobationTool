@@ -4,13 +4,35 @@
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 25,
+  "sources": 27,
   "sentiment": {
     "positive": 0,
-    "neutral": 15,
-    "negative": 11
+    "neutral": 16,
+    "negative": 12
   },
   "latest_articles": [
+    {
+      "id": "98a82d9b50f20520d1fdfde0c5de2886b65fa85e",
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-LagoDonald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyah…",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-23T11:55:29+00:00",
+      "sentiment": "negative",
+      "confidence": 0.5,
+      "evidence": "Gaza, Syria and beyond"
+    },
+    {
+      "id": "a492525d7e10f617f55242c4881678df1670adb3",
+      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-23T10:19:19+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": "The civil war in Syria aggravated tensions"
+    },
     {
       "id": "c85431d8b20f6592c4b4452390387c032a206f54",
       "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
@@ -208,30 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.7,
       "evidence": "Syria Weighs Joining Saudi Mutual Defense Pact"
-    },
-    {
-      "id": "2b5190d25efaa4afa0281b4f1d0d174f51811f6b",
-      "title": "US teen whose father arranged her marriage to Islamic State fighter convicted for weapons training",
-      "summary": "‘You try to leave, it is death,’ Halima Salman testified. Her mother and defense attorneys wept after the verdictA New York woman whose father took her to Syria as a teenager and arranged her marriage to an Islamic State…",
-      "url": "https://www.theguardian.com/us-news/2026/oct/28/teen-marriage-convicted-islamic-state",
-      "source": "World news - The Guardian",
-      "published_at": "2026-10-28T13:36:39+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "arranged her marriage to an Islamic State fighter"
-    },
-    {
-      "id": "ef8a7d6422e7d92ee2a1f72ce561ba0bf7bda8f7",
-      "title": "Jordan Says Its Deadly Strikes in Syria Targeted Islamic State",
-      "summary": "The airstrikes late Monday, which a Syrian agency said killed at least seven civilians, were in retaliation for an attack on a Jordanian church, Jordan said.",
-      "url": "https://www.nytimes.com/2026/10/27/world/middleeast/jordan-syria-strikes-attack.html",
-      "source": "NYT > World News",
-      "published_at": "2026-10-27T13:42:36+00:00",
-      "sentiment": "negative",
-      "confidence": 0.7,
-      "evidence": "killed at least seven civilians...retaliation for an attack"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-22T16:34:49Z"
+  "last_updated": "2026-12-23T16:27:47Z"
 }
