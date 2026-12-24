@@ -1,16 +1,27 @@
 {
   "country": "ES",
-  "score": 73,
+  "score": 74,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 274,
+  "trend": 1,
+  "sources": 271,
   "sentiment": {
     "positive": 9,
-    "neutral": 226,
-    "negative": 41
+    "neutral": 224,
+    "negative": 40
   },
   "latest_articles": [
+    {
+      "id": "88b73b525364badf4b9b5d34453fa18c14f342cb",
+      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+      "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-23T17:23:30+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Put This Spanish Village on the Map"
+    },
     {
       "id": "d8eb7911707ffa9e8cbea3f6a2f10aad3aeaf35b",
       "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
@@ -211,19 +222,8 @@
       "published_at": "2026-12-10T19:36:16+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "d24382ea0e623440b0ee069e705c2ce950d05980",
-      "title": "E.U. abruptly delays decision on budget and Ukraine funding",
-      "summary": "Spanish Prime Minister Pedro Sánchez said he could not greenlight a deal after his party lost in elections last month, prompting the whole gathering to be effectively scrapped.",
-      "url": "https://www.washingtonpost.com/world/2026/12/10/eu-abruptly-delays-decision-budget-ukraine-funding/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-10T18:00:00+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Spanish Prime Minister Pedro Sánchez said he could not greenlight a deal"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-23T16:27:47Z"
+  "last_updated": "2026-12-24T16:14:17Z"
 }

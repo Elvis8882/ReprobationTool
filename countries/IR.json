@@ -4,13 +4,24 @@
   "score_label": "Negative",
   "assessment": "High negative coverage",
   "trend": 0,
-  "sources": 618,
+  "sources": 605,
   "sentiment": {
-    "positive": 33,
-    "neutral": 192,
-    "negative": 394
+    "positive": 30,
+    "neutral": 190,
+    "negative": 386
   },
   "latest_articles": [
+    {
+      "id": "74c4ce8e51934ec335a1febbbe0d1425f5e02cbe",
+      "title": "Beirut’s Christmas tree goes up in flames during protests",
+      "summary": "Hezbollah was quick to distance itself from the fire, which came as its supporters were burning tires to block roads as part of the Iran-backed group’s demonstrations against the government.",
+      "url": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-23T16:45:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Iran-backed group"
+    },
     {
       "id": "2751d19d40d690696e6d93a0aba244a61969ec7c",
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -219,19 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.8,
       "evidence": "Iran-backed group’s leader claims Lebanese authorities"
-    },
-    {
-      "id": "637404de12c4f565d89d91c11234697c18d15c31",
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "source": "International: Top News And Analysis",
-      "published_at": "2026-12-20T13:26:34+00:00",
-      "sentiment": "negative",
-      "confidence": 0.8,
-      "evidence": "Iran-backed Houthis strike Jeddah gas company"
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-23T16:27:47Z"
+  "last_updated": "2026-12-24T16:14:17Z"
 }

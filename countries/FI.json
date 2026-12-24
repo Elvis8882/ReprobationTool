@@ -1,16 +1,27 @@
 {
   "country": "FI",
-  "score": 72,
+  "score": 71,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 119,
+  "trend": -1,
+  "sources": 117,
   "sentiment": {
-    "positive": 10,
-    "neutral": 101,
+    "positive": 9,
+    "neutral": 100,
     "negative": 8
   },
   "latest_articles": [
+    {
+      "id": "ac10cc2686df5a2cd44d6dbec3e917f67a16136c",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-23T16:54:36+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "evidence": "Finland says unmanned object shot down"
+    },
     {
       "id": "f26913ba9b75a08ddefe9f2907005124b9374e23",
       "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
@@ -200,18 +211,8 @@
       "published_at": "2026-11-26T18:52:50+00:00",
       "sentiment": "neutral",
       "sentiment_fallback": true
-    },
-    {
-      "id": "34ecedf13eaf1dafafd807079b201f82084c8f91",
-      "title": "EU leaders wrestle over Ukraine aid as potential Le Pen victory sparks fear",
-      "summary": "Slovakia, Hungary and Czechia want to opt out of €45bn Ukraine loan, as Germany tries to protect funding from possible far-right French presidencyEurope live – latest updatesEU leaders were bracing for a clash over long-…",
-      "url": "https://www.theguardian.com/world/2026/nov/26/eu-leaders-braced-for-clashes-over-ukraine-aid-at-budget-talks",
-      "source": "World news - The Guardian",
-      "published_at": "2026-11-26T17:51:17+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-23T16:27:47Z"
+  "last_updated": "2026-12-24T16:14:17Z"
 }
