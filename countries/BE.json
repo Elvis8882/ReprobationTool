@@ -1,16 +1,27 @@
 {
   "country": "BE",
-  "score": 82,
+  "score": 84,
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
-  "trend": 0,
-  "sources": 128,
+  "trend": 2,
+  "sources": 127,
   "sentiment": {
     "positive": 14,
     "neutral": 109,
-    "negative": 5
+    "negative": 4
   },
   "latest_articles": [
+    {
+      "id": "09f9db993007038984913fb206ce098ba24fe5c5",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-24T16:58:08+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Belgium's king uses Christmas message to call for end"
+    },
     {
       "id": "a88bfc17806aa2d29c3d7896bf0bbdd3f35ce94a",
       "title": "Majority of Ukraine war refugees stay under EU protection as numbers rise - The Brussels Times",
@@ -213,18 +224,8 @@
       "sentiment": "neutral",
       "confidence": 0.2,
       "evidence": "Carles Puigdemont fled to Belgium"
-    },
-    {
-      "id": "195bba28bd5c6a13c54bf060a972e2abe3c670cf",
-      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-      "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-10T22:41:59+00:00",
-      "sentiment": "neutral",
-      "sentiment_fallback": true
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-24T16:14:17Z"
+  "last_updated": "2026-12-25T16:22:05Z"
 }

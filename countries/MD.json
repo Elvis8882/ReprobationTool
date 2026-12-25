@@ -4,13 +4,24 @@
   "score_label": "No Commentary",
   "assessment": "Mostly neutral/positive coverage",
   "trend": 0,
-  "sources": 8,
+  "sources": 9,
   "sentiment": {
     "positive": 7,
-    "neutral": 1,
+    "neutral": 2,
     "negative": 0
   },
   "latest_articles": [
+    {
+      "id": "90d671ea6b40deb5902a409f499d7e1387596e4a",
+      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "source": "NYT > World News",
+      "published_at": "2026-12-25T05:01:28+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Like Armenia and Moldova, Serbia is facing uncomfortable questions"
+    },
     {
       "id": "8aefa99ce5cce80e80febb0e411fa8a76cb7d30f",
       "title": "INTERVIEW: Prime Minister of Moldova Vasile Tofan in Rīga / Article - Latvian Public Media",
@@ -101,5 +112,5 @@
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-24T16:14:17Z"
+  "last_updated": "2026-12-25T16:22:05Z"
 }

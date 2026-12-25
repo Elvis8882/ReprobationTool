@@ -1,0 +1,41 @@
+{
+  "id": "fb4a2dc77019d1859434ba1983992e321dcbcaa1",
+  "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+  "summary_full": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there was no indication it was a targeted attack on Finland.",
+  "summary_public": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there was no indication it was a targeted attack on Finland.",
+  "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+  "published_at": "2026-12-25T15:20:48+00:00",
+  "source": "World (Washington post)",
+  "language": "en",
+  "countries_detected": [
+    "FI",
+    "RU",
+    "UA"
+  ],
+  "countries_scored": [
+    "FI",
+    "RU",
+    "UA"
+  ],
+  "sentiment_by_country": {
+    "FI": {
+      "label": "neutral",
+      "confidence": 0.2,
+      "evidence": "Finland says it downed a suspected Russian cruise missile"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.9,
+      "evidence": "Russia’s war of aggression against Ukraine"
+    },
+    "UA": {
+      "label": "neutral",
+      "confidence": 0.3,
+      "evidence": "Russia’s war of aggression against Ukraine"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-25T16:22:04+00:00",
+  "processed_at": "2026-12-25T16:22:04+00:00"
+}

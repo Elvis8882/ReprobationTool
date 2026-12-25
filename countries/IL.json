@@ -4,13 +4,57 @@
   "score_label": "Caution",
   "assessment": "Moderate negative coverage",
   "trend": 0,
-  "sources": 639,
+  "sources": 634,
   "sentiment": {
     "positive": 13,
-    "neutral": 418,
-    "negative": 209
+    "neutral": 416,
+    "negative": 206
   },
   "latest_articles": [
+    {
+      "id": "cb09c09c503533f2e628bd1b8f8066bb32cc9087",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News - World",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.1,
+      "evidence": "Gaza"
+    },
+    {
+      "id": "654caadd14ec15161b9158382379b7f9de0e6624",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with…",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-25T14:57:53+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Gaza"
+    },
+    {
+      "id": "3a95a178fe8c0b79c6df1fb2e16d8d0077ac9cad",
+      "title": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
+      "summary": "Taybeh, a Christian town in the Israeli-occupied West Bank, has become a target of intensifying violence by Jewish settlers. Residents say they live in fear.",
+      "url": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
+      "source": "World (Washington post)",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "sentiment": "negative",
+      "confidence": 0.8,
+      "evidence": "intensifying violence by Jewish settlers"
+    },
+    {
+      "id": "e1ab7434c1e85e02c688d3a0148fc5e9bb20dde3",
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West BankIsrael has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a patter…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "source": "World news - The Guardian",
+      "published_at": "2026-12-25T06:00:44+00:00",
+      "sentiment": "neutral",
+      "confidence": 0.2,
+      "evidence": "Israel has been engaged in the steady appropriation of land"
+    },
     {
       "id": "fa6237d75bb48b708134cc5b48a002881d56664a",
       "title": "Documenting West Bank violence, a Post photojournalist became a target",
@@ -186,52 +230,8 @@
       "sentiment": "negative",
       "confidence": 0.5,
       "evidence": "criticise Israeli controls on aid shipments"
-    },
-    {
-      "id": "e943673e8156f793d2d2e62f28aeef96c3a5144a",
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-21T13:33:52+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.3,
-      "evidence": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas"
-    },
-    {
-      "id": "f5430df02f12688c27695b4f0e9e04753f5748db",
-      "title": "What We Know About Iran’s Military Budget",
-      "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-      "source": "NYT > World News",
-      "published_at": "2026-12-21T10:11:10+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "U.S.-Israeli war"
-    },
-    {
-      "id": "7f555b9265d7815783e3d81a1be0137d7b1cf5d8",
-      "title": "'Hot' Israeli Spy Sparked Espionage Scare After Targeting Young Trump Aide",
-      "summary": "Israel is a close US ally, but its intelligence services keep tabs on American politics.",
-      "url": "https://www.ndtv.com/world-news/10-10-israeli-spy-sparked-honeypot-scare-in-us-after-targeting-trump-aide-12492699#publisher=newsstand",
-      "source": "NDTV News - World-news",
-      "published_at": "2026-12-21T06:33:33+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.2,
-      "evidence": "Israel is a close US ally"
-    },
-    {
-      "id": "ad0a80e1762efe7a6c7741fb02ef6d28c2c7dcfb",
-      "title": "Israel’s Eisenkot condemns violence at anti-government protests",
-      "summary": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
-      "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-      "source": "World (Washington post)",
-      "published_at": "2026-12-20T16:00:00+00:00",
-      "sentiment": "neutral",
-      "confidence": 0.1,
-      "evidence": ""
     }
   ],
   "window_days": 90,
-  "last_updated": "2026-12-24T16:14:17Z"
+  "last_updated": "2026-12-25T16:22:05Z"
 }
