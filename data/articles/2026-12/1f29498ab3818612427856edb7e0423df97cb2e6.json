@@ -1,0 +1,41 @@
+{
+  "id": "1f29498ab3818612427856edb7e0423df97cb2e6",
+  "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+  "summary_full": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+  "summary_public": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+  "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+  "published_at": "2026-12-25T17:47:16+00:00",
+  "source": "NYT > World News",
+  "language": "en",
+  "countries_detected": [
+    "FI",
+    "RU",
+    "UA"
+  ],
+  "countries_scored": [
+    "FI",
+    "RU",
+    "UA"
+  ],
+  "sentiment_by_country": {
+    "FI": {
+      "label": "neutral",
+      "confidence": 0.4,
+      "evidence": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile"
+    },
+    "RU": {
+      "label": "negative",
+      "confidence": 0.8,
+      "evidence": "likely a Russian Cruise Missile"
+    },
+    "UA": {
+      "label": "neutral",
+      "confidence": 0.3,
+      "evidence": "Russia-Ukraine war has spilled over"
+    }
+  },
+  "llm_version": "v3-eu",
+  "llm_perspective": "EU",
+  "llm_attempted_at": "2026-12-26T15:36:12+00:00",
+  "processed_at": "2026-12-26T15:36:12+00:00"
+}
